@@ -6,11 +6,11 @@ As an agent you must follow the guide in this AGENTS.md file.
 
 ## 0. Conventions
 
-### Fonts
+### 0.1 Fonts
 
 - Use the nerd font ttf-meslo-nerd.
 
-### Visuals
+### 0.2 Visuals
 
 Mostly for bar and mangowl
 
@@ -22,17 +22,17 @@ Mostly for bar and mangowl
   - The terminal and lockscreen shares a subtle transparency (85%). Blur stays on. 
 - **Animations**: on (zoom open/close, 100-400ms, 0ms focus)
 
-### Keybinding Scheme
+### 0.3 Keybinding Scheme
 
 - The movement is done by using the hjkl keys, that means, based on vim writing style.
 - The primary key is SUPER
 - Shortcuts will be worked later when modifying mango. Modify this line when the keybindings are completed.
 
-### Apps
+### 0.4 Apps
 
 Each configuration for an app must have it's own config files in a directory called `<app>`, where `<app>` is the name of the app for it .config files. Then it must be linked by a symlink into the `~/.config/` files. Each app must be in the `install.sh` so that it links automatically.
 
-### Colorscheme
+### 0.5 Colorscheme
 The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt Orange**).
 
 - **Color Theory:** Warm Analogous core (Espresso Brown backgrounds -> Burnt Orange accents -> Yellowish-Beige foregrounds) balanced with Split-Complementary cool accents (Dark/Sage Green, Muted Teal/Slate) and Dusty Pink.
@@ -108,3 +108,11 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - Install minimal dependencies for working
   - Should update already installed services
 - This step is before starting the modification of some apps in particular, so just have this considered, do not change any configuration of the applications right now. 
+
+## 2.0 Mango Configuration
+
+We are going to be working use the modular structure in `mango` directory.
+
+### 2.1 Colorscheme
+
+Modify the colors in mango so that it follows the color conventions in 0.5
