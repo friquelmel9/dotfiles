@@ -47,3 +47,38 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - All fo these can have different grades based on the importance or personal preference. For example, a lighter orange can be used for workspaces fill color, while the border line have a stronger orange.
 - For this purpose, there should be a file (css, .md, or another) that stores this convention for latter. If written in this file, write them in the section "ColorScheme" or "ColorPalette". It must follow color theory.
 - If any change is made in the color pallete, made sure to change it inside theme and the documentatiion inside this file.
+
+## 1.3 Main applications
+
+- My linux values are:
+  - Easy to use
+  - Minimal stuff on screen
+  - Keyboard max usage, minimize using the mouse.
+  - Must be reliable
+- My linux workflow uses the following app/services:
+  - `mangowl`: Wayland compositor
+  - `waybar`: Status bar
+  - `obsidian`: Notetaking app
+  - `neovim`: IDE / Text editor
+  - `ticktick`: Task Manager
+  - `brave`: Internet Browser
+  - `vesktop`: Discord
+  - `steam`: For gaming
+  - `networkmanager`: Wifi and Internet Services.
+  - `bluez`+`bluez-utils`: Bluetooth Services
+  - `pipewire`+`wireplumber`+`pavucontrol`: Audio and volume
+  - `brightnessctl`: Brigthness settings
+  - `wlr-randr`+`gnome-keyring`+`xdg-desktop-portal`: Displays, keyring and portals
+  - `mako`: Notification Daemon
+  - `polkit-gnome`: Polkit GUI Agent
+  - `cliphist`+`wl-clipboard`: Clipboard and clipboard history
+  - `rofi`: App launcher
+  - `grim`+`slurp`: Screenshots
+  - `swayidle`+`swaylock`: Screen-off lock with timers
+  - `swaybg`: Wallpaper setter
+  - `playerctl`: Media Keys 
+- There should be a bash script that install these applications using yay. Call it `app_install.sh`
+  - It should ask beforehand if you want to install it
+  - Install minimal dependencies for working
+  - Should update already installed services
+- This step is before starting the modification of some apps in particular, so just have this considered, do not change any configuration of the applications right now. 
