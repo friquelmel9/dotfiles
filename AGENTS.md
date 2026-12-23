@@ -116,3 +116,7 @@ We are going to be working use the modular structure in `mango` directory.
 ### 2.1 Colorscheme
 
 Modify the colors in mango so that it follows the color conventions in 0.5
+
+### 2.2 Visuals
+
+Modify the appareance in mango so that it follows the visual conventions in 0.2

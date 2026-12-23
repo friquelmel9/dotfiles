@@ -24,6 +24,7 @@ CORE_DESKTOP_PKGS=(
     "swaylock"
     "swaybg"
     "playerctl"
+    "capitaine-cursors"
 )
 
 SERVICES_PKGS=(
