@@ -6,6 +6,32 @@ As an agent you must follow the guide in this AGENTS.md file.
 
 ## 0. Conventions
 
+### Fonts
+
+- Use the nerd font ttf-meslo-nerd.
+
+### Visuals
+
+Mostly for bar and mangowl
+
+- **Gaps**: Inner and outer gaps are 10px around/between windows.
+- **Corners**: Corner radius s subtle 5px. The bar doesn't have corners. This works for mango, rofi, mako and swaylock.
+- **Height**: The top bar has a thickness of 35px
+- **Transparency**: 
+  - Bar, rofi and mako are almost non-transparent (95%)
+  - The terminal and lockscreen shares a subtle transparency (85%). Blur stays on. 
+- **Animations**: on (zoom open/close, 100-400ms, 0ms focus)
+
+### Keybinding Scheme
+
+- The movement is done by using the hjkl keys, that means, based on vim writing style.
+- The primary key is SUPER
+- Shortcuts will be worked later when modifying mango. Modify this line when the keybindings are completed.
+
+### Apps
+
+Each configuration for an app must have it's own config files in a directory called `<app>`, where `<app>` is the name of the app for it .config files. Then it must be linked by a symlink into the `~/.config/` files. Each app must be in the `install.sh` so that it links automatically.
+
 ### Colorscheme
 The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt Orange**).
 
