@@ -1,0 +1,45 @@
+[widget.active_window]
+scale = 1.25
+display = "icon_only"
+
+[widget.workspaces]
+style = "regular"
+separator = ""
+#labels
+show_lables = false
+hide_when_empty = false
+
+[widget.audio_visualizer]
+bands = 15
+centered = false
+show_when_idle = true
+
+[widget.media]
+artist_first = true
+
+[widget.date]
+format = "{:%D}"
+
+[widget.volume]
+show_glyph = true
+
+[widget.Spacer]
+length = 10
+type = "spacer"
+
+[widget.Spacer_2]
+type = "spacer"
+
+[widget.cat]
+cat_size = 34
+type = "dotnetrob/cat:cat"
+
+[widget.launcher]
+custom_image = "/usr/share/icons/hicolor/scalable/apps/org.cachyos.hello.svg"
+scale = 1.45
+
+[widget.network]
+show_label = false
+
+[widget.recorder]
+type = "noctalia/screen_recorder:recorder"

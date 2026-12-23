@@ -1,0 +1,34 @@
+[bar.default]
+#position
+position = "top"
+enabled = true
+#margins
+margin_ends = 0
+margin_edge = 0
+margin_opposite_edge = 0
+#spacing
+padding = 25
+widget_spacing = 5
+#widgets
+start = [ "launcher", "Spacer", "workspaces", "Spacer", "active_window" ]
+center = [ "audio_visualizer", "Spacer", "date", "clock", "Spacer", "tray" ]
+end = ["notifications","network","Spacer", "volume", "Spacer", "brightness","battery","session"
+]
+#looks
+thickness = 35
+background_opacity = 0.95
+compositor_blur = true
+#border
+border = "outline_variant"
+border_width = 0.0
+#shadow
+shadow = true
+contact_shadow = false
+#panel
+panel_overlap = 1
+# radius
+radius_bottom_left = 0
+radius_bottom_right = 0
+radius_top_left = 0
+radius_top_right = 0
+
