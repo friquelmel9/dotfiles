@@ -1,0 +1,4 @@
+[shell]
+polkit_agent = true
+settings_show_advanced = true
+

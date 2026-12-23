@@ -1,0 +1,11 @@
+[wallpaper.default]
+path = "/usr/share/wallpapers/cachyos-wallpapers/Cachy_Topography3.jpg"
+
+[theme]
+builtin = "Noctalia"
+mode = "dark"
+source = "wallpaper"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "kcolorscheme", "qt" ]
+
