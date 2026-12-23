@@ -4,9 +4,8 @@ display = "icon_only"
 
 [widget.workspaces]
 style = "regular"
-separator = ""
 #labels
-show_lables = false
+show_labels = false
 hide_when_empty = false
 
 [widget.audio_visualizer]
