@@ -4,6 +4,27 @@ In this experimental branch we are going and try to make a setup for CatchyOS an
 
 As an agent you must follow the guide in this AGENTS.md file. 
 
+## 0. Conventions
+
+### Colorscheme
+The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt Orange**).
+
+- **Color Theory:** Warm Analogous core (Espresso Brown backgrounds -> Burnt Orange accents -> Yellowish-Beige foregrounds) balanced with Split-Complementary cool accents (Dark/Sage Green, Muted Teal/Slate) and Dusty Pink.
+- **Primary Readability Rule:** For tasks involving constant reading or writing (terminals, Neovim, file managers, logs), always use **dark brown backgrounds** (`#1C1611` / `#241C16`) with **yellowish-beige text** (`#F2E5C6`, ~13:1 contrast). Reserve solid orange fills for compact UI indicators (active workspace pills, focused borders, badges), and use `#1C1611` text on top of solid orange fills (~6.2:1 contrast).
+
+| Role | Token (`theme/palette.toml`) | Hex | Usage |
+| :--- | :--- | :--- | :--- |
+| Brown (Base / Surface) | `bg.base` / `bg.surface` | `#1C1611` / `#241C16` | Main & panel backgrounds |
+| Brown (Elevated / Muted) | `bg.elevated` / `bg.muted` | `#2E241C` / `#3B2E24` | Popups, inactive borders/pills |
+| Yellowish-Beige (Text) | `fg.primary` / `fg.secondary` | `#F2E5C6` / `#C7B698` | Primary & muted text |
+| Beige (Icons) | `fg.icon` | `#E6D3B3` | Bar, launcher, & UI icons |
+| White (Fallback) | `fg.white` | `#FAF4E8` | High-emphasis fallback |
+| Orange (Strong / Fill / Soft) | `orange.strong` / `orange.fill` / `orange.soft` | `#E86A17` / `#E07D28` / `#F09B4E` | Borders (strong), active fills (fill), highlights (soft) |
+| Orange (Tint) | `orange.tint` | `#4A2D18` | Subtle selection/pill background |
+| Dark Green / Sage | `accents.green_dark` / `accents.green_text` | `#3E6B48` / `#7DA87B` | Badges/overlays (dark), code/ANSI green (sage) |
+| Pink (Accent / Dark) | `accents.pink_accent` / `accents.pink_dark` | `#D9788C` / `#9E475B` | Special tags/keywords, rose fills |
+| Ochre / Terracotta / Teal / Slate | `accents.yellow` / `red` / `teal` / `blue` | `#E2B154` / `#C94A38` / `#6D9490` / `#7E97A6` | Warnings, urgent/errors, ANSI cyan & blue |
+
 ## 1. Previous Instructions
 
 ### 1.1 Savefile
@@ -11,6 +32,18 @@ As an agent you must follow the guide in this AGENTS.md file.
 - All changes must be made inside the dotfiles workspace, in the experimental branch. 
 - In `.config`, the changes are applied through a symlink. In `.config`, a symlink via `ln -s` should be made, and all previous configurations must be backed by .bak directories if needed. If the directories can be rollback by `git`, then the .bak directories are not needed.
 - Don't make commits yourself. The commits must be manually added by me to check code revision if I need to change the result. Make sure your changes are modular, because the prompts will also be.
+- The changes are going to be made in the following sections (for example, in some section there will be a mango focus, a alacritty focus, etc.)
 
+## 1.2 Color Scheme
 
-
+- For the following instructions, we must try to follow a color scheme that guarantees Readibility for usage. 
+- The color scheme will be followed by various applications, such as mangoWL, the bar (not sure which one to use yet), alacritty, neovim, gretter, etc. So all plausible cases should be considered.
+- The color scheme must follow an orange-brown scheme. The details are:
+  - Orange: Used for important colorfills (such as workspaces in the bar or the border in the current window on mangoWL)
+  - Brown: For backgrounds
+  - Beige: For icons
+  - Fonts should be in a yellowish/beige color, or in defect, white
+  - Other colors are also available if they are used properly, such as green (dark green) or pink.
+  - All fo these can have different grades based on the importance or personal preference. For example, a lighter orange can be used for workspaces fill color, while the border line have a stronger orange.
+- For this purpose, there should be a file (css, .md, or another) that stores this convention for latter. If written in this file, write them in the section "ColorScheme" or "ColorPalette". It must follow color theory.
+- If any change is made in the color pallete, made sure to change it inside theme and the documentatiion inside this file.
