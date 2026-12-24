@@ -6,6 +6,7 @@
     // "width": 1280, // Waybar width
     "spacing": 4, // Gaps between modules (4px)
     "modules-left": [
+        "image#distro",
         "mango/workspaces",
         "mango/layout",
         "custom/media"
@@ -32,6 +33,12 @@
         "custom/power"
     ],
     // Modules configuration
+    "image#distro": {
+        "exec": "$HOME/.config/waybar/scripts/distro-logo.sh",
+        "size": 18,
+        "interval": 0,
+        "tooltip": true
+    },
     // "sway/workspaces": {
     //     "disable-scroll": true,
     //     "all-outputs": true,

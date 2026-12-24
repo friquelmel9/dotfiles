@@ -127,6 +127,14 @@ button:hover {
     color: #ffffff;
 }
 
+#image.distro {
+    background-color: @bg_surface;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    padding: 3px 4px;
+    margin: 3px 4px 3px 8px;
+}
+
 #window,
 #workspaces {
     margin: 0 4px;
