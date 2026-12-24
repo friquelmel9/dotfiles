@@ -9,6 +9,7 @@ DEFAULT_APPS=(
     "fish"
     "mango"
     "noctalia"
+    "waybar"
 )
 
 # Check whether a target path is already managed by git (either a symlink into

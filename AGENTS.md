@@ -128,3 +128,13 @@ The keybindings have been modified manually. Things to consider:
 - Even though the conventions said to use hjkl for the movement between windows/panels, I found it better to just use the arrow keys, so it will stay at that at the moment
 - Clipboard, Mic mut, session exit, power, all-outputs screenshot, direct app binding and quit compositor will not have binding yet.
 - While there's no file manager decided, the file manager doesn't have a binding.
+
+### 2.4 Autostart
+
+The autostart will be implemented after all apps are working well
+
+## 3.0 Waybar implementation
+
+Check if Waybar is installed correctly and the files works to start waybar (even though they are with a sway implementation, this will be changed later).
+
+
