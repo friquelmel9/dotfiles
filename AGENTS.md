@@ -26,7 +26,7 @@ Mostly for bar and mangowl
 
 - The movement is done by using the hjkl keys, that means, based on vim writing style.
 - The primary key is SUPER
-- Shortcuts will be worked later when modifying mango. Modify this line when the keybindings are completed.
+- Shortcuts are explain in detail on section 2.3
 
 ### 0.4 Apps
 
@@ -119,4 +119,12 @@ Modify the colors in mango so that it follows the color conventions in 0.5
 
 ### 2.2 Visuals
 
-Modify the appareance in mango so that it follows the visual conventions in 0.2
+Modify the appareance in mango so that it follows the visual conventions in 0.2. Some conventions:
+- Even though the strong is for primary usage and soft is for secondary usage, we will consider toogling false fullscren as strong (primary usage) and the current window as secondary usage colors.
+
+### 2.3 Keybindings
+
+The keybindings have been modified manually. Things to consider:
+- Even though the conventions said to use hjkl for the movement between windows/panels, I found it better to just use the arrow keys, so it will stay at that at the moment
+- Clipboard, Mic mut, session exit, power, all-outputs screenshot, direct app binding and quit compositor will not have binding yet.
+- While there's no file manager decided, the file manager doesn't have a binding.
