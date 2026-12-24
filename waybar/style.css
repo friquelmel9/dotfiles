@@ -1,3 +1,29 @@
+/* Canonical palette from theme/palette.toml (Warm Umber & Burnt Orange) */
+@define-color bg_base #1C1611;
+@define-color bg_surface #241C16;
+@define-color bg_elevated #2E241C;
+@define-color bg_muted #3B2E24;
+
+@define-color fg_primary #F2E5C6;
+@define-color fg_secondary #C7B698;
+@define-color fg_icon #E6D3B3;
+@define-color fg_white #FAF4E8;
+@define-color fg_on_orange #1C1611;
+
+@define-color orange_strong #E86A17;
+@define-color orange_fill #E07D28;
+@define-color orange_soft #F09B4E;
+@define-color orange_tint #4A2D18;
+
+@define-color green_dark #3E6B48;
+@define-color green_text #7DA87B;
+@define-color pink_accent #D9788C;
+@define-color pink_dark #9E475B;
+@define-color yellow #E2B154;
+@define-color red #C94A38;
+@define-color teal #6D9490;
+@define-color blue #7E97A6;
+
 * {
     /* `otf-font-awesome` is required to be installed for icons */
     font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
@@ -5,9 +31,10 @@
 }
 
 window#waybar {
-    background-color: rgba(43, 48, 59, 0.5);
-    border-bottom: 3px solid rgba(100, 114, 125, 0.5);
-    color: #ffffff;
+    background-color: alpha(@bg_base, 0.95);
+    border-bottom: 3px solid alpha(@bg_muted, 0.95);
+    border-radius: 0;
+    color: @fg_primary;
     transition-property: background-color;
     transition-duration: .5s;
 }
@@ -25,6 +52,7 @@ window#waybar.solo {
 }
 */
 
+/*
 window#waybar.termite {
     background-color: #3F3F3F;
 }
@@ -33,6 +61,7 @@ window#waybar.chromium {
     background-color: #000000;
     border: none;
 }
+*/
 
 button {
     /* Use box-shadow instead of border so the text isn't offset */

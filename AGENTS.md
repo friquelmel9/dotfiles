@@ -137,4 +137,7 @@ The autostart will be implemented after all apps are working well
 
 Check if Waybar is installed correctly and the files works to start waybar (even though they are with a sway implementation, this will be changed later).
 
+### 3.1 Visual bar
+
+First, make the bar that follows the conventions from this file. This includes only the colors, line, and background. Do not change the visual configuration of the widgets/plugins that are on the bar (such as workspaces), they are going to be worked individually.
 

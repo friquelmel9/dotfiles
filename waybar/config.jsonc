@@ -1,15 +1,13 @@
 // -*- mode: jsonc -*-
 {
     // "layer": "top", // Waybar at top layer
-    // "position": "bottom", // Waybar position (top|bottom|left|right)
-    "height": 50, // Waybar height (to be removed for auto height)
+    // "position": "top", // Waybar position (top|bottom|left|right)
+    "height": 35, 
     // "width": 1280, // Waybar width
     "spacing": 4, // Gaps between modules (4px)
-    // Choose the order of the modules
     "modules-left": [
-        "sway/workspaces",
-        "sway/mode",
-        "sway/scratchpad",
+        "mango/workspaces",
+        "mango/layout",
         "custom/media"
     ],
     "modules-center": [
