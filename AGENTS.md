@@ -141,3 +141,41 @@ Check if Waybar is installed correctly and the files works to start waybar (even
 
 First, make the bar that follows the conventions from this file. This includes only the colors, line, and background. Do not change the visual configuration of the widgets/plugins that are on the bar (such as workspaces), they are going to be worked individually.
 
+### 3.2 Widgets
+
+The idea is to have the following widgets in order left to right. The elements inside a section are also ordered left to right.
+
+- **Left**:
+  - Image based on the distribution (currently, aceppts only CatchyOS) 
+  - Workspaces
+  - Mango Layout
+  - Image of the current window app
+
+- **Middle**:
+  - Current date in format %Y-%m-%d or %F, that means for example today is 2026-12-24
+  - Current hour, minute and second in format HH:MM:SS, for example 18:04:41
+  - Actively run apps that doesn't close (I don't know the term), for example, vesktop still runs even if there's no window open. If vesktop is open, then the icon shows 
+
+- **Rigth**:
+  - Wifi symbol that indicates if there's connection. 
+  - Notification widget
+  - A pill that includes the following:
+    - Volume Indicator (the symbol and volume percentage)
+    - Symbol that indicates if the miic is muted or not
+  - Power button that lets select between power off, lockdown or sleep mode.
+
+We are going to work one by one, so don't include them directly until we go to that widget section. If we need an script in python, bash, or any other language, create it in the folder `waybar/scripts`
+
+Each widget should have like a "bubble" or "circle" that contains it. This refers to a pill. If a pill is indicated, then the widgets inside are contained inside the same bubble. Only include the pill if explicit stated.
+
+#### 3.2.1 Distribution Logo
+
+For the diistribution logo, make an exec script that reads ID=, so that it makes easy to support other distros layer. You can use the image from `usr/share/icons/cachyos.svg`. 
+
+Include the bubble.
+
+### 3.2.2 Workspaces
+
+For the workspaces, :wq
+
+
