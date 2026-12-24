@@ -172,10 +172,15 @@ Each widget should have like a "bubble" or "circle" that contains it. This refer
 
 For the diistribution logo, make an exec script that reads ID=, so that it makes easy to support other distros layer. You can use the image from `usr/share/icons/cachyos.svg`. 
 
-Include the bubble.
-
 ### 3.2.2 Workspaces
 
-For the workspaces, :wq
+Consider the following rules:
 
+- Workspaces widget doesn't have a pill
+- Each workspace should be a circle. 
+  -If the workspace is in current usage, the circle transform into a pill horizontally, with a color green.
+  - If the workspace is not in usage, but it has content in it, then it must be a color (could be yellow)
+  - If the workspace is not in usage and it doesn't have any content, then the color must be a dulled color. 
+  - The circles are not tagged
 
+Take as reference the image in `source/references` as a reference, but still follow the conventions defined earlier.

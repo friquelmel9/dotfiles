@@ -39,6 +39,12 @@
         "interval": 0,
         "tooltip": true
     },
+    "mango/workspaces": {
+        "format": "",
+        "hide-empty": false,
+        "on-click": "activate",
+        "on-click-right": "toggle"
+    },
     // "sway/workspaces": {
     //     "disable-scroll": true,
     //     "all-outputs": true,

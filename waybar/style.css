@@ -82,23 +82,70 @@ button:hover {
     background-color: #a37800;
 }
 
-#workspaces button {
-    padding: 0 5px;
+#workspaces {
     background-color: transparent;
-    color: #ffffff;
+    border: none;
+    padding: 0;
+}
+
+/* Occupied (inactive, has content): yellow circle */
+#workspaces button {
+    all: unset;
+    min-width: 16px;
+    min-height: 16px;
+    padding: 0;
+    margin: 10px 2px;
+    border: none;
+    border-radius: 999px;
+    box-shadow: none;
+    background-image: none;
+    background-color: @yellow;
+    color: transparent;
+    transition: min-width 0.15s ease, background-color 0.15s ease, opacity 0.15s ease;
+}
+
+/* Override global `* { font-size: 13px; }` so empty labels don't stretch dots vertically */
+#workspaces button label {
+    font-size: 0;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+/* Empty (inactive, no content): dulled circle */
+#workspaces button.empty {
+    background-color: alpha(@yellow, 0.5);
+}
+
+/* Active (current usage): green horizontal pill (must follow .empty) */
+#workspaces button.focused,
+#workspaces button.active {
+    min-width: 30px;
+    background-color: @green_text;
+    box-shadow: none;
+}
+
+/* Urgent: terracotta red */
+#workspaces button.urgent {
+    background-color: @red;
 }
 
 #workspaces button:hover {
-    background: rgba(0, 0, 0, 0.2);
+    box-shadow: none;
+    opacity: 0.85;
 }
 
-#workspaces button.focused, #workspaces button.active {
-    background-color: #64727D;
-    box-shadow: inset 0 -3px #ffffff;
+/* Keep overview button readable if Mango overview mode is active */
+#workspaces button.overview {
+    min-width: 0;
+    padding: 0 8px;
+    background-color: @orange_fill;
+    color: @fg_on_orange;
 }
 
-#workspaces button.urgent {
-    background-color: #eb4d4b;
+#workspaces button.overview label {
+    font-size: 12px;
 }
 
 #mode {
