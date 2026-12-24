@@ -22,7 +22,7 @@ compositor_blur = true
 border = "outline_variant"
 border_width = 0.0
 #shadow
-shadow = true
+shadow = false
 contact_shadow = false
 #panel
 panel_overlap = 1
