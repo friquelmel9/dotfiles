@@ -188,3 +188,7 @@ Take as reference the image in `source/references` as a reference, but still fol
 #### 3.2.3 Mango Layout
 
 For the Mango layout, make it that it looks similar to the active pill in workspaces, but with a different color that any of the workspaces appareances and includes the abbreviation of the layout. 
+
+#### 3.2.4 Current selected window
+
+The next widget should put the image of the current app been selected (in the `source/references` it was Alacritty). If there's no app or the app doesn't have an image, it must be a pill. The pill will contain the image in both cases (image or not)

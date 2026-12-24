@@ -9,11 +9,12 @@
         "image#distro",
         "mango/workspaces",
         "mango/layout",
-        "custom/media"
+        "group/active-window"
     ],
     "modules-center": [
         "sway/window"
     ],
+    /*
     "modules-right": [
         "mpd",
         "idle_inhibitor",
@@ -32,6 +33,7 @@
         "tray",
         "custom/power"
     ],
+    */
     // Modules configuration
     "image#distro": {
         "exec": "$HOME/.config/waybar/scripts/distro-logo.sh",
@@ -47,6 +49,18 @@
     },
     "mango/layout": {
         "format": "{symbol}"
+    },
+    "group/active-window": {
+        "orientation": "horizontal",
+        "modules": [
+            "mango/window"
+        ]
+    },
+    "mango/window": {
+        "format": "",
+        "icon": true,
+        "icon-size": 16,
+        "icon-spacing": 0
     },
     // "sway/workspaces": {
     //     "disable-scroll": true,
