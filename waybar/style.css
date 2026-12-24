@@ -150,10 +150,10 @@ button:hover {
 
 /* Mango Layout */
 #layout {
-    min-width: 16px;
+    min-width: 20px;
     min-height: 16px;
     padding: 1px 4px 0 4px;
-    margin: 8px 8px;
+    margin: 8px 8px 8px 0px;
     border: none;
     border-radius: 999px;
     background-color: @blue;
