@@ -35,7 +35,7 @@
     // Modules configuration
     "image#distro": {
         "exec": "$HOME/.config/waybar/scripts/distro-logo.sh",
-        "size": 18,
+        "size": 22,
         "interval": 0,
         "tooltip": true
     },
