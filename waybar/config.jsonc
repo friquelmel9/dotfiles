@@ -45,6 +45,9 @@
         "on-click": "activate",
         "on-click-right": "toggle"
     },
+    "mango/layout": {
+        "format": "{symbol}"
+    },
     // "sway/workspaces": {
     //     "disable-scroll": true,
     //     "all-outputs": true,

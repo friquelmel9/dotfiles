@@ -172,7 +172,7 @@ Each widget should have like a "bubble" or "circle" that contains it. This refer
 
 For the diistribution logo, make an exec script that reads ID=, so that it makes easy to support other distros layer. You can use the image from `usr/share/icons/cachyos.svg`. 
 
-### 3.2.2 Workspaces
+#### 3.2.2 Workspaces
 
 Consider the following rules:
 
@@ -184,3 +184,7 @@ Consider the following rules:
   - The circles are not tagged
 
 Take as reference the image in `source/references` as a reference, but still follow the conventions defined earlier.
+
+#### 3.2.3 Mango Layout
+
+For the Mango layout, make it that it looks similar to the active pill in workspaces, but with a different color that any of the workspaces appareances and includes the abbreviation of the layout. 

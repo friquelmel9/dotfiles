@@ -148,6 +148,21 @@ button:hover {
     font-size: 12px;
 }
 
+/* Mango Layout */
+#layout {
+    min-width: 16px;
+    min-height: 16px;
+    padding: 1px 4px 0 4px;
+    margin: 8px 8px;
+    border: none;
+    border-radius: 999px;
+    background-color: @blue;
+    color: @bg_base;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+}
+
 #mode {
     background-color: #64727D;
     box-shadow: inset 0 -3px #ffffff;
