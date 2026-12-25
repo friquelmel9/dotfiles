@@ -204,7 +204,6 @@ button:hover {
 #disk,
 #temperature,
 #backlight,
-#network,
 #pulseaudio,
 #wireplumber,
 #custom-media,
@@ -234,6 +233,10 @@ button:hover {
 /* If workspaces is the rightmost module, omit right margin */
 .modules-right > widget:last-child > #workspaces {
     margin-right: 0;
+}
+
+.modules-right {
+    margin-right: 8px;
 }
 
 /* Date and Clock pill */
@@ -317,12 +320,27 @@ label:focus {
     background-color: #90b1b1;
 }
 
+/* Wifi pill */
 #network {
-    background-color: #2980b9;
+    min-width: 20px;
+    min-height: 24px;
+    padding: 0 8px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_icon;
+    font-family: "MesloLGL Nerd Font", monospace;
+    font-size: 12.5px;
 }
 
-#network.disconnected {
-    background-color: #f53c3c;
+#network:hover {
+    border-color: @orange_soft;
+}
+
+#network.disconnected,
+#network.disabled {
+    color: @red;
 }
 
 #pulseaudio {
