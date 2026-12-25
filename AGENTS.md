@@ -152,8 +152,9 @@ The idea is to have the following widgets in order left to right. The elements i
   - Image of the current window app
 
 - **Middle**:
-  - Current date in format %Y-%m-%d or %F, that means for example today is 2026-12-24
-  - Current hour, minute and second in format HH:MM:SS, for example 18:04:41
+  - A pill that contains:
+    - Current date in format %Y-%m-%d or %F, that means for example today is 2026-12-24
+    - Current hour, minute and second in format HH:MM:SS, for example 18:04:41
   - Actively run apps that doesn't close (I don't know the term), for example, vesktop still runs even if there's no window open. If vesktop is open, then the icon shows 
 
 - **Rigth**:
@@ -192,3 +193,9 @@ For the Mango layout, make it that it looks similar to the active pill in worksp
 #### 3.2.4 Current selected window
 
 The next widget should put the image of the current app been selected (in the `source/references` it was Alacritty). If there's no app or the app doesn't have an image, it must be a pill. The pill will contain the image in both cases (image or not)
+
+#### 3.2.5 Date and Clock
+
+The widget should be a date in the format Year-Month-Day (ex: 2026-12-25) and Hour (ex: 02:00:00). They both have to be in the same pill.
+
+#### 3.2.6

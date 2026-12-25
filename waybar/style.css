@@ -198,7 +198,6 @@ button:hover {
     box-shadow: inset 0 -3px #ffffff;
 }
 
-#clock,
 #battery,
 #cpu,
 #memory,
@@ -238,8 +237,17 @@ button:hover {
     margin-right: 0;
 }
 
+/* Date and Clock pill */
 #clock {
-    background-color: #64727D;
+    min-height: 24px;
+    padding: 0 12px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_primary;
+    font-family: "MesloLGL Nerd Font", monospace;
+    font-size: 12px;
 }
 
 #battery {
