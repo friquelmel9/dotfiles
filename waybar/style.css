@@ -1,8 +1,7 @@
 /* Canonical palette from theme/palette.toml (Warm Umber & Burnt Orange) */
 @define-color bg_base #1C1611;
 @define-color bg_surface #241C16;
-@define-color bg_elevated #2E241C;
-@define-color bg_muted #3B2E24;
+@define-color bg_elevated #2E241C; @define-color bg_muted #3B2E24;
 
 @define-color fg_primary #F2E5C6;
 @define-color fg_secondary #C7B698;
@@ -165,7 +164,7 @@ button:hover {
 
 /* Current selected window pill (stays visible even when empty or iconless) */
 #active-window {
-    min-width: 24px;
+    min-width: 30px;
     min-height: 24px;
     padding: 0px 0px;
     margin: 5px 0px;
@@ -181,7 +180,7 @@ button:hover {
 }
 
 #active-window #window image {
-    margin: 0;
+    margin: 0px 4px;
     padding: 4px;
 }
 
