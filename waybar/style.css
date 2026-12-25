@@ -87,7 +87,7 @@ button:hover {
     min-width: 16px;
     min-height: 16px;
     padding: 0;
-    margin: 10px 2px;
+    margin: 12px 2px;
     border: none;
     border-radius: 999px;
     box-shadow: none;
@@ -414,6 +414,25 @@ label:focus {
 }
 
 #pulseaudio.mic.source-muted {
+    color: @red;
+}
+
+/* Power button pill */
+#custom-power {
+    min-width: 10px;
+    min-height: 24px;
+    padding: 0 8.5px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_icon;
+    font-family: "MesloLGL Nerd Font Propo";
+    font-size: 12.5px;
+}
+
+#custom-power:hover {
+    border-color: @red;
     color: @red;
 }
 

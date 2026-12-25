@@ -221,3 +221,12 @@ This pill contains two widgets:
   This one has to be made by a python scripts using gtk3 and gtk-layer-shell popup
   It also supports mouse-wheel scrolling with step of 5%.
   - The second is a microphone symbol. If the microphone is muted, a muted symbol appears.
+
+
+#### 3.2.10 Off Button
+
+This pill contains only a power off button. When pressed, a little section with other three buttons to select:
+  - Lockdown the computer
+  - Sleep mode
+  - Turn Off mode
+Each button should have the same pill form as the other one-text pills (such as notifications) but with a bottom text outside out of the pill indicating the usage. The menu is popped like the volume indicator.

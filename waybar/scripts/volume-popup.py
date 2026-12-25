@@ -22,8 +22,8 @@ from gi.repository import Gdk, GLib, Gtk, GtkLayerShell  # noqa: E402
 
 # Positioning relative to the top-right screen edge (adjust RIGHT_MARGIN if
 # modules are added/removed to the right of the volume pill in Waybar).
-TOP_MARGIN = 41  # 35px bar height + 6px gap
-RIGHT_MARGIN = 8  # Matches .modules-right margin-right in style.css
+TOP_MARGIN = 30  # 35px bar height + 6px gap
+RIGHT_MARGIN = 44  # Leaves room for the power button pill + 4px spacing + 8px right margin
 
 MIN_VOLUME = 0
 MAX_VOLUME = 100
