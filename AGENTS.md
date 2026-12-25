@@ -15,10 +15,10 @@ As an agent you must follow the guide in this AGENTS.md file.
 Mostly for bar and mangowl
 
 - **Gaps**: Inner and outer gaps are 10px around/between windows.
-- **Corners**: Corner radius s subtle 5px. The bar doesn't have corners. This works for mango, rofi, mako and swaylock.
+- **Corners**: Corner radius s subtle 5px. The bar doesn't have corners. This works for mango, rofi, swaync and swaylock.
 - **Height**: The top bar has a thickness of 35px
 - **Transparency**: 
-  - Bar, rofi and mako are almost non-transparent (95%)
+  - Bar, rofi and swaync are almost non-transparent (95%)
   - The terminal and lockscreen shares a subtle transparency (85%). Blur stays on. 
 - **Animations**: on (zoom open/close, 100-400ms, 0ms focus)
 
@@ -95,7 +95,7 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `pipewire`+`wireplumber`+`pavucontrol`: Audio and volume
   - `brightnessctl`: Brigthness settings
   - `wlr-randr`+`gnome-keyring`+`xdg-desktop-portal`: Displays, keyring and portals
-  - `mako`: Notification Daemon
+  - `swaync`: Notification Daemon
   - `polkit-gnome`: Polkit GUI Agent
   - `cliphist`+`wl-clipboard`: Clipboard and clipboard history
   - `rofi`: App launcher
@@ -205,3 +205,11 @@ The widget should be a pill that contains the active apps. If there's no active 
 #### 3.2.7 Wifi
 
 The widget should be a symbol of no wifi, a symbol of cable wifi and a symbol of wifi. When pressed, it should open the internet manager to see. Contain it in a pill
+
+#### 3.2.8 Notification 
+
+The notification widget should be the typical symbol for notifications. If possible, a little number with the current notifications not readed. If more than 9 notifications are in place, then use the symbol "*". 
+
+When clicked, a list of the notifications should be listed and be able to click them or ignore them.
+
+Because of the limitations, use swaync in the implementation, replacing mako

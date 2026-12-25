@@ -16,7 +16,8 @@
         "tray"
     ],
     "modules-right": [
-        "network"
+        "network",
+        "custom/notification"
     ],
     /*
     "modules-right": [
@@ -247,6 +248,15 @@
             "default": ["", "", ""]
         },
         "on-click": "pavucontrol"
+    },
+    "custom/notification": {
+        "exec": "$HOME/.config/waybar/scripts/notifications.sh",
+        "return-type": "json",
+        "escape": false,
+        "restart-interval": 2,
+        "tooltip": true,
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw"
     },
     "custom/media": {
         "format": "{icon} {text}",

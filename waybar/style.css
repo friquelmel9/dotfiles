@@ -6,10 +6,7 @@
 @define-color fg_primary #F2E5C6;
 @define-color fg_secondary #C7B698;
 @define-color fg_icon #E6D3B3;
-@define-color fg_white #FAF4E8;
-@define-color fg_on_orange #1C1611;
-
-@define-color orange_strong #E86A17;
+@define-color fg_white #FAF4E8; @define-color fg_on_orange #1C1611; @define-color orange_strong #E86A17;
 @define-color orange_fill #E07D28;
 @define-color orange_soft #F09B4E;
 @define-color orange_tint #4A2D18;
@@ -322,16 +319,16 @@ label:focus {
 
 /* Wifi pill */
 #network {
-    min-width: 20px;
+    min-width: 10px;
     min-height: 24px;
-    padding: 0 8px;
+    padding: 0 8.5px;
     margin: 5px 0;
     border: 1px solid @bg_muted;
     border-radius: 999px;
     background-color: @bg_base;
     color: @fg_icon;
-    font-family: "MesloLGL Nerd Font", monospace;
-    font-size: 12.5px;
+    font-family: "MesloLGL Nerd Font Propo";
+    font-size: 12px;
 }
 
 #network:hover {
@@ -341,6 +338,36 @@ label:focus {
 #network.disconnected,
 #network.disabled {
     color: @red;
+}
+
+/* Notification pill (swaync) */
+#custom-notification {
+    min-width: 10px;
+    min-height: 24px;
+    padding: 0 8px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_icon;
+    font-family: "MesloLGL Nerd Font Propo";
+    font-size: 12.5px;
+}
+
+#custom-notification:hover {
+    border-color: @orange_soft;
+}
+
+#custom-notification.notification {
+    color: @orange_soft;
+}
+
+#custom-notification.dnd {
+    color: @fg_secondary;
+}
+
+#custom-notification.dnd.notification {
+    color: @orange_soft;
 }
 
 #pulseaudio {
