@@ -12,7 +12,8 @@
         "group/active-window"
     ],
     "modules-center": [
-        "clock"
+        "clock",
+        "tray"
     ],
     /*
     "modules-right": [
@@ -152,12 +153,8 @@
         }
     },
     "tray": {
-        // "icon-size": 21,
-        "spacing": 10,
-        // "icons": {
-        //   "blueman": "bluetooth",
-        //   "TelegramDesktop": "$HOME/.local/share/icons/hicolor/16x16/apps/telegram.png"
-        // }
+        "icon-size": 16,
+        "spacing": 8
     },
     "clock": {
         "interval": 1,

@@ -179,7 +179,7 @@ Consider the following rules:
 
 - Workspaces widget doesn't have a pill
 - Each workspace should be a circle. 
-  -If the workspace is in current usage, the circle transform into a pill horizontally, with a color green.
+  - If the workspace is in current usage, the circle transform into a pill horizontally, with a color green.
   - If the workspace is not in usage, but it has content in it, then it must be a color (could be yellow)
   - If the workspace is not in usage and it doesn't have any content, then the color must be a dulled color. 
   - The circles are not tagged
@@ -192,10 +192,12 @@ For the Mango layout, make it that it looks similar to the active pill in worksp
 
 #### 3.2.4 Current selected window
 
-The next widget should put the image of the current app been selected (in the `source/references` it was Alacritty). If there's no app or the app doesn't have an image, it must be a pill. The pill will contain the image in both cases (image or not)
+The next widget should put the image of the current app been selected (in the `source/references` it was Alacritty). If there's no app or the app doesn't have an image, it must be a pill. The pill will contain the image in both cases (image or not).
 
 #### 3.2.5 Date and Clock
 
 The widget should be a date in the format Year-Month-Day (ex: 2026-12-25) and Hour (ex: 02:00:00). They both have to be in the same pill.
 
-#### 3.2.6
+#### 3.2.6 Background Apps
+
+The widget should be a pill that contains the active apps. If there's no active apps, then the pill should not be visible. The apps should be in the center of the pill, and expand if there more active apps in the background. Examples of background apps are Vesktop.
