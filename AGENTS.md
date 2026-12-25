@@ -201,3 +201,7 @@ The widget should be a date in the format Year-Month-Day (ex: 2026-12-25) and Ho
 #### 3.2.6 Background Apps
 
 The widget should be a pill that contains the active apps. If there's no active apps, then the pill should not be visible. The apps should be in the center of the pill, and expand if there more active apps in the background. Examples of background apps are Vesktop.
+
+#### 3.2.7 Wifi
+
+The widget should be a symbol of no wifi, a symbol of cable wifi and a symbol of wifi. When pressed, it should open the internet manager to see. Contain it in a pill
