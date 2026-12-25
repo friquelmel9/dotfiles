@@ -14,7 +14,7 @@ CORE_DESKTOP_PKGS=(
     "waybar"
     "alacritty"
     "rofi"
-    "mako"
+    "swaync"
     "polkit-gnome"
     "cliphist"
     "wl-clipboard"
