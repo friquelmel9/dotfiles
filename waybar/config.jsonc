@@ -17,7 +17,8 @@
     ],
     "modules-right": [
         "network",
-        "custom/notification"
+        "custom/notification",
+        "group/audio"
     ],
     /*
     "modules-right": [
@@ -230,24 +231,42 @@
         "tooltip-format-disabled": "Wi-Fi disabled",
         "on-click": "alacritty -e nmtui"
     },
-    "pulseaudio": {
-        // "scroll-step": 1, // %, can be a float
-        "format": "{volume}% {icon} {format_source}",
-        "format-bluetooth": "{volume}% {icon} {format_source}",
-        "format-bluetooth-muted": "󰅶 {icon} {format_source}",
-        "format-muted": "󰅶 {format_source}",
-        "format-source": "{volume}% ",
-        "format-source-muted": "",
+    "group/audio": {
+        "orientation": "horizontal",
+        "modules": [
+            "pulseaudio#volume",
+            "pulseaudio#mic"
+        ]
+    },
+    "pulseaudio#volume": {
+        "format": "{icon} {volume}%",
+        "format-bluetooth": "{icon}󰂯 {volume}%",
+        "format-bluetooth-muted": "󰝟󰂯 {volume}%",
+        "format-muted": "󰝟 {volume}%",
         "format-icons": {
-            "headphone": "",
-            "hands-free": "󰂑",
-            "headset": "󰂑",
-            "phone": "",
-            "portable": "",
-            "car": "",
-            "default": ["", "", ""]
+            "headphone": "󰋋",
+            "hands-free": "󰋎",
+            "headset": "󰋎",
+            "phone": "󰏲",
+            "portable": "󰏲",
+            "car": "󰄋",
+            "default": ["󰕿", "󰖀", "󰕾"]
         },
-        "on-click": "pavucontrol"
+        "scroll-step": 5,
+        "max-volume": 100,
+        "tooltip-format": "{desc}\nVolume: {volume}%",
+        "on-click": "$HOME/.config/waybar/scripts/volume-popup.py",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    },
+    "pulseaudio#mic": {
+        "format": "{format_source}",
+        "format-bluetooth": "{format_source}",
+        "format-bluetooth-muted": "{format_source}",
+        "format-muted": "{format_source}",
+        "format-source": "󰍬",
+        "format-source-muted": "󰍭",
+        "tooltip-format": "{source_desc}\nMic: {source_volume}%",
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"
     },
     "custom/notification": {
         "exec": "$HOME/.config/waybar/scripts/notifications.sh",

@@ -213,3 +213,11 @@ The notification widget should be the typical symbol for notifications. If possi
 When clicked, a list of the notifications should be listed and be able to click them or ignore them.
 
 Because of the limitations, use swaync in the implementation, replacing mako
+
+#### 3.2.9 Volume and Mic Indicator
+
+This pill contains two widgets:
+  - First one is the volume symbol that indicates the volume level along with the percentage. If pressed, a volume modifier (if possible, an slider with jumps of 5% from 0 to 100). 
+  This one has to be made by a python scripts using gtk3 and gtk-layer-shell popup
+  It also supports mouse-wheel scrolling with step of 5%.
+  - The second is a microphone symbol. If the microphone is muted, a muted symbol appears.
