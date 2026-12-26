@@ -1,0 +1,570 @@
+/* Canonical palette from theme/palette.toml (Warm Umber & Burnt Orange) */
+@define-color bg_base #1C1611;
+@define-color bg_surface #241C16;
+@define-color bg_elevated #2E241C; @define-color bg_muted #3B2E24;
+
+@define-color fg_primary #F2E5C6;
+@define-color fg_secondary #C7B698;
+@define-color fg_icon #E6D3B3;
+@define-color fg_white #FAF4E8; @define-color fg_on_orange #1C1611; @define-color orange_strong #E86A17;
+@define-color orange_fill #E07D28;
+@define-color orange_soft #F09B4E;
+@define-color orange_tint #4A2D18;
+
+@define-color green_dark #3E6B48;
+@define-color green_text #7DA87B;
+@define-color pink_accent #D9788C;
+@define-color pink_dark #9E475B;
+@define-color yellow #E2B154;
+@define-color red #C94A38;
+@define-color teal #6D9490;
+@define-color blue #7E97A6;
+
+* {
+    font-family: "GeistMono Nerd Font", sans-serif;
+    font-size: 13px;
+}
+
+window#waybar {
+    background-color: alpha(@bg_elevated, 0.95);
+    border-bottom: 3px solid alpha(@bg_muted, 0.95);
+    border-radius: 0;
+    color: @fg_primary;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/*
+window#waybar.empty {
+    background-color: transparent;
+}
+window#waybar.solo {
+    background-color: #FFFFFF;
+}
+*/
+
+/*
+window#waybar.termite {
+    background-color: #3F3F3F;
+}
+
+window#waybar.chromium {
+    background-color: #000000;
+    border: none;
+}
+*/
+
+button {
+    /* Use box-shadow instead of border so the text isn't offset */
+    box-shadow: inset 0 -3px transparent;
+    /* Avoid rounded borders under each button name */
+    border: none;
+    border-radius: 0;
+}
+
+/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
+button:hover {
+    background: inherit;
+    box-shadow: inset 0 -3px #ffffff;
+}
+
+/* you can set a style on hover for any module like this */
+
+#workspaces {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+/* Occupied (inactive, has content): yellow circle */
+#workspaces button {
+    all: unset;
+    min-width: 16px;
+    min-height: 16px;
+    padding: 0;
+    margin: 12px 2px;
+    border: none;
+    border-radius: 999px;
+    box-shadow: none;
+    background-image: none;
+    background-color: @yellow;
+    color: transparent;
+    transition: min-width 0.15s ease, background-color 0.15s ease, opacity 0.15s ease;
+}
+
+/* Override global `* { font-size: 13px; }` so empty labels don't stretch dots vertically */
+#workspaces button label {
+    font-size: 0;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+/* Empty (inactive, no content): dulled circle */
+#workspaces button.empty {
+    background-color: alpha(@yellow, 0.5);
+}
+
+/* Active (current usage): green horizontal pill (must follow .empty) */
+#workspaces button.focused,
+#workspaces button.active {
+    min-width: 30px;
+    background-color: @green_text;
+    box-shadow: none;
+}
+
+/* Urgent: terracotta red */
+#workspaces button.urgent {
+    background-color: @red;
+}
+
+#workspaces button:hover {
+    box-shadow: none;
+    opacity: 0.85;
+}
+
+/* Keep overview button readable if Mango overview mode is active */
+#workspaces button.overview {
+    min-width: 0;
+    padding: 0 8px;
+    background-color: @orange_fill;
+    color: @fg_on_orange;
+}
+
+#workspaces button.overview label {
+    font-size: 12px;
+}
+
+/* Mango Layout */
+#layout {
+    min-width: 20px;
+    min-height: 16px;
+    padding: 1px 4px 0 4px;
+    margin: 8px 8px 8px 0px;
+    border: none;
+    border-radius: 999px;
+    background-color: @blue;
+    color: @bg_base;
+    font-family: "GeistMono Nerd Font", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Current selected window pill (stays visible even when empty or iconless) */
+#active-window {
+    min-width: 30px;
+    min-height: 24px;
+    padding: 0px 0px;
+    margin: 5px 0px;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+}
+
+#active-window #window {
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+}
+
+#active-window #window image {
+    margin: 0px 4px;
+    padding: 4px;
+}
+
+/* Override global `* { font-size: 13px; }` so empty title doesn't stretch the pill */
+#active-window #window label {
+    font-size: 0;
+    min-width: 0;
+    min-height: 0;
+    margin: 0px;
+    padding: 0;
+}
+
+#mode {
+    background-color: #64727D;
+    box-shadow: inset 0 -3px #ffffff;
+}
+
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#wireplumber,
+#custom-media,
+#mode,
+#idle_inhibitor,
+#scratchpad,
+#power-profiles-daemon,
+#mpd {
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+#image.distro {
+    padding: 0 6px 0 10px;
+}
+
+#window,
+#workspaces {
+    margin: 0 4px;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left > widget:first-child > #workspaces {
+    margin-left: 0;
+}
+
+/* If workspaces is the rightmost module, omit right margin */
+.modules-right > widget:last-child > #workspaces {
+    margin-right: 0;
+}
+
+.modules-right {
+    margin-right: 8px;
+}
+
+/* Date and Clock pill */
+#clock {
+    min-height: 24px;
+    padding: 0 12px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_primary;
+    font-family: "GeistMono Nerd Font", monospace;
+    font-size: 12px;
+}
+
+#battery {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+#battery.charging, #battery.plugged {
+    color: #ffffff;
+    background-color: #26A65B;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
+
+/* Using steps() instead of linear as a timing function to limit cpu usage */
+#battery.critical:not(.charging) {
+    background-color: #f53c3c;
+    color: #ffffff;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#power-profiles-daemon {
+    padding-right: 15px;
+}
+
+#power-profiles-daemon.performance {
+    background-color: #f53c3c;
+    color: #ffffff;
+}
+
+#power-profiles-daemon.balanced {
+    background-color: #2980b9;
+    color: #ffffff;
+}
+
+#power-profiles-daemon.power-saver {
+    background-color: #2ecc71;
+    color: #000000;
+}
+
+label:focus {
+    background-color: #000000;
+}
+
+#cpu {
+    background-color: #2ecc71;
+    color: #000000;
+}
+
+#memory {
+    background-color: #9b59b6;
+}
+
+#disk {
+    background-color: #964B00;
+}
+
+#backlight {
+    background-color: #90b1b1;
+}
+
+/* Wifi pill */
+#network {
+    min-width: 0px;
+    min-height: 24px;
+    padding: 0 8.5px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_icon;
+    font-family: "GeistMono Nerd Font Propo";
+    font-size: 18px;
+}
+
+#network:hover {
+    border-color: @orange_soft;
+}
+
+#network.disconnected,
+#network.disabled {
+    color: @red;
+}
+
+/* Notification pill (swaync) */
+#custom-notification {
+    min-width: 10px;
+    min-height: 24px;
+    padding: 0 8px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_icon;
+    font-family: "GeistMono Nerd Font Propo";
+    font-size: 14px;
+}
+
+#custom-notification:hover {
+    border-color: @orange_soft;
+}
+
+#custom-notification.notification {
+    color: @orange_soft;
+}
+
+#custom-notification.dnd {
+    color: @fg_secondary;
+}
+
+#custom-notification.dnd.notification {
+    color: @orange_soft;
+}
+
+/* Volume and Mic Indicator pill */
+#audio {
+    min-height: 24px;
+    padding: 0 2px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+}
+
+#audio:hover {
+    border-color: @orange_soft;
+}
+
+#pulseaudio.volume {
+    padding: 0 6px 0 9px;
+    margin: 4px 0;
+    background-color: transparent;
+    color: @fg_primary;
+    font-family: "GeistMono Nerd Font Propo", "GeistMono Nerd Font", monospace;
+    font-size: 13px;
+}
+
+#pulseaudio.volume:hover {
+    color: @orange_soft;
+}
+
+#pulseaudio.volume.muted,
+#pulseaudio.volume.sink-muted {
+    color: @red;
+}
+
+#pulseaudio.mic {
+    min-width: 14px;
+    padding: 0 9px 0 6px;
+    margin: 4px 0;
+    border-left: 1px solid alpha(@bg_muted, 0.8);
+    background-color: transparent;
+    color: @fg_icon;
+    font-family: "GeistMono Nerd Font Propo";
+    font-size: 12.5px;
+}
+
+#pulseaudio.mic:hover {
+    color: @orange_soft;
+}
+
+#pulseaudio.mic.source-muted {
+    color: @red;
+}
+
+/* Power button pill */
+#custom-power {
+    min-width: 10px;
+    min-height: 24px;
+    padding: 0 8.5px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+    color: @fg_icon;
+    font-family: "GeistMono Nerd Font Propo";
+    font-size: 15px;
+}
+
+#custom-power:hover {
+    border-color: @red;
+    color: @red;
+}
+
+#wireplumber {
+    background-color: #fff0f5;
+    color: #000000;
+}
+
+#wireplumber.muted {
+    background-color: #f53c3c;
+}
+
+#custom-media {
+    background-color: #66cc99;
+    color: #2a5c45;
+    min-width: 100px;
+}
+
+#custom-media.custom-spotify {
+    background-color: #66cc99;
+}
+
+#custom-media.custom-vlc {
+    background-color: #ffa000;
+}
+
+#temperature {
+    background-color: #f0932b;
+}
+
+#temperature.critical {
+    background-color: #eb4d4b;
+}
+
+/* Background Apps pill (auto-hidden by Waybar when empty) */
+#tray {
+    min-height: 24px;
+    padding: 0 10px;
+    margin: 5px 0;
+    border: 1px solid @bg_muted;
+    border-radius: 999px;
+    background-color: @bg_base;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: @red;
+    border-radius: 999px;
+}
+
+#idle_inhibitor {
+    background-color: #2d3436;
+}
+
+#idle_inhibitor.activated {
+    background-color: #ecf0f1;
+    color: #2d3436;
+}
+
+#mpd {
+    background-color: #66cc99;
+    color: #2a5c45;
+}
+
+#mpd.disconnected {
+    background-color: #f53c3c;
+}
+
+#mpd.stopped {
+    background-color: #90b1b1;
+}
+
+#mpd.paused {
+    background-color: #51a37a;
+}
+
+#language {
+    background: #00b093;
+    color: #740864;
+    padding: 0 5px;
+    margin: 0 5px;
+    min-width: 16px;
+}
+
+#keyboard-state {
+    background: #97e1ad;
+    color: #000000;
+    padding: 0 0px;
+    margin: 0 5px;
+    min-width: 16px;
+}
+
+#keyboard-state > label {
+    padding: 0 5px;
+}
+
+#keyboard-state > label.locked {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad.empty {
+    background-color: transparent;
+}
+
+#privacy {
+    padding: 0;
+}
+
+#privacy-item {
+    padding: 0 5px;
+    color: white;
+}
+
+#privacy-item.screenshare {
+    background-color: #cf5700;
+}
+
+#privacy-item.audio-in {
+    background-color: #1ca000;
+}
+
+#privacy-item.audio-out {
+    background-color: #0069d4;
+}
+
+#privacy-item.location {
+    background-color: #00afff;
+}

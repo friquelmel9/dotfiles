@@ -1,0 +1,42 @@
+# Canonical Orange-Brown Color Palette (CachyOS / Arch Dotfiles)
+# Color Theory: Warm Analogous core (Espresso Brown -> Burnt Orange -> Yellowish-Beige)
+# with Split-Complementary accents (Muted Forest/Sage Green, Dusty Teal) + Dusty Rose Pink.
+#
+# Readability Rule:
+# - Long-reading/writing surfaces (terminals, editors, file managers, lists) MUST use
+#   brown backgrounds (`bg.*`) with yellowish-beige foregrounds (`fg.primary`).
+# - Solid orange fills are reserved for compact UI highlights (workspace pills, borders,
+#   badges), paired with `bg.base` (`#1C1611`) text when text sits inside a bright orange fill.
+
+[meta]
+name = "Warm Umber & Burnt Orange"
+mode = "dark"
+
+[bg]
+base     = "#1C1611" # Main background (terminal, editor, bar base)
+surface  = "#241C16" # Panels, bar modules, cards
+elevated = "#2E241C" # Popups, hover states, unfocused window borders
+muted    = "#3B2E24" # Dividers, inactive workspace pills, subtle borders
+
+[fg]
+primary   = "#F2E5C6" # Yellowish-beige: main text (~13.0:1 on bg.base)
+secondary = "#C7B698" # Warm sand: comments, subtitles, muted labels (~8.2:1 on bg.base)
+icon      = "#E6D3B3" # Beige: icons in bars, launchers, file managers (~11.0:1 on bg.base)
+white     = "#FAF4E8" # Warm white: high-emphasis fallback (~15.1:1 on bg.base)
+on_orange = "#1C1611" # Dark brown text for legibility inside solid orange fills (~6.2:1)
+
+[orange]
+strong = "#E86A17" # Focused window border (mango), primary CTA
+fill   = "#E07D28" # Active workspace fill, selected item background
+soft   = "#F09B4E" # Hover highlight, secondary active indicator
+tint   = "#4A2D18" # Low-contrast orange tint for subtle pill/selection backgrounds
+
+[accents]
+green_dark  = "#3E6B48" # Dark green: success badge fill, overlay border
+green_text  = "#7DA87B" # Sage green: readable terminal/code green, git added
+pink_accent = "#D9788C" # Dusty pink: global/special tag, syntax keywords
+pink_dark   = "#9E475B" # Deep rose: subtle rose badge/fill
+yellow      = "#E2B154" # Warm ochre: warnings, strings, search match
+red         = "#C94A38" # Terracotta red: urgent windows, errors
+teal        = "#6D9490" # Muted teal: ANSI cyan, LSP info
+blue        = "#7E97A6" # Warm slate blue: ANSI blue, secondary links

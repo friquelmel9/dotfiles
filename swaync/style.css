@@ -1,0 +1,147 @@
+/* Canonical palette from theme/palette.toml (Warm Umber & Burnt Orange)
+ * bg.base      #1C1611 | bg.surface  #241C16 | bg.elevated #2E241C | bg.muted #3B2E24
+ * fg.primary   #F2E5C6 | fg.secondary #C7B698 | fg.icon    #E6D3B3 | fg.on_orange #1C1611
+ * orange.strong #E86A17 | orange.fill #E07D28 | orange.soft #F09B4E | orange.tint #4A2D18
+ * red          #C94A38 | yellow      #E2B154 | green_text  #7DA87B
+ */
+
+* {
+    font-family: "GeistMono Nerd Font", sans-serif;
+    font-size: 13px;
+}
+
+.control-center {
+    background-color: rgba(28, 22, 17, 0.95);
+    border: 1px solid #3B2E24;
+    border-radius: 5px;
+    padding: 10px;
+    color: #F2E5C6;
+}
+
+.control-center-list {
+    background: transparent;
+}
+
+.control-center-list-placeholder {
+    color: #C7B698;
+    opacity: 0.7;
+}
+
+.floating-notifications {
+    background: transparent;
+}
+
+.notification-row {
+    outline: none;
+}
+
+.notification {
+    background-color: rgba(36, 28, 22, 0.95);
+    border: 1px solid #3B2E24;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 4px 0;
+    color: #F2E5C6;
+}
+
+.notification.critical {
+    border-color: #C94A38;
+}
+
+.notification.low {
+    border-color: #2E241C;
+}
+
+.notification-content {
+    background: transparent;
+    padding: 4px;
+}
+
+.summary {
+    color: #F2E5C6;
+    font-weight: bold;
+}
+
+.body {
+    color: #C7B698;
+}
+
+.time {
+    color: #C7B698;
+    font-size: 11px;
+    margin-right: 24px;
+}
+
+.notification-action {
+    background-color: #2E241C;
+    border: 1px solid #3B2E24;
+    border-radius: 5px;
+    color: #F2E5C6;
+    padding: 4px 8px;
+    margin: 4px 2px 0 2px;
+}
+
+.notification-action:hover {
+    background-color: #E07D28;
+    border-color: #E86A17;
+    color: #1C1611;
+}
+
+.close-button {
+    background-color: transparent;
+    border: none;
+    border-radius: 5px;
+    color: #E6D3B3;
+    min-width: 22px;
+    min-height: 22px;
+    margin: 6px;
+}
+
+.close-button:hover {
+    background-color: #C94A38;
+    color: #1C1611;
+}
+
+.widget-title {
+    color: #F2E5C6;
+    font-weight: bold;
+    padding: 4px 4px 8px 4px;
+}
+
+.widget-title > button {
+    background-color: #2E241C;
+    border: 1px solid #3B2E24;
+    border-radius: 5px;
+    color: #F2E5C6;
+    font-weight: normal;
+    padding: 2px 10px;
+}
+
+.widget-title > button:hover {
+    background-color: #E07D28;
+    border-color: #E86A17;
+    color: #1C1611;
+}
+
+.widget-dnd {
+    background-color: #241C16;
+    border: 1px solid #3B2E24;
+    border-radius: 5px;
+    color: #F2E5C6;
+    padding: 6px 10px;
+    margin-bottom: 8px;
+}
+
+.widget-dnd > switch {
+    background-color: #3B2E24;
+    border-radius: 999px;
+}
+
+.widget-dnd > switch:checked {
+    background-color: #E07D28;
+}
+
+.widget-dnd > switch slider {
+    background-color: #F2E5C6;
+    border-radius: 999px;
+}
