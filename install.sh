@@ -12,6 +12,7 @@ DEFAULT_APPS=(
     "starship"
     "swaync"
     "waybar"
+    "fastfetch"
 )
 
 # Check whether a target path is already managed by git (either a symlink into
