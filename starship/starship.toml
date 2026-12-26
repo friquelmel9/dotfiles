@@ -48,7 +48,7 @@ blue        = "#7E97A6"
 description = "Local non-root user@host"
 when = 'test "$(id -u)" -ne 0 && test -z "$SSH_CONNECTION" && test -z "$SSH_CLIENT" && test -z "$SSH_TTY"'
 command = 'printf "%s@%s" "$(id -un)" "$(uname -n)"'
-shell = ["sh", "-c"]
+shell = ["sh"]
 style = "bg:green_dark fg:fg_primary bold"
 format = '[](fg:green_dark)[ $output ]($style)[](fg:green_dark bg:bg_muted)'
 
