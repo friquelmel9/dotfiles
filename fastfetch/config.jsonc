@@ -9,6 +9,22 @@
       "right": 3
     }
   },
+  "display": {
+    "key": {"width": 11},
+    "color": {
+      "title": "#7Da87B",
+      "keys": "#E07D28",
+      "output": "#F2E5C6",
+      "separator": "#C7B698"
+    },
+    "percent": {
+      "color": {
+        "green": "#7DA87B",
+        "yellow": "#E2B154",
+        "red": "#C94A38"
+      }
+    }
+  },
   "modules": [ // Modules here: https://fastfetch.dev/modules/
     "title",
     "separator",
@@ -22,13 +38,16 @@
     },
     "packages",
     //**DESKTOPTERMINAL**
-    "separator",
-    "wm",
+    "break",
+    {
+      "type": "wm",
+      "key": "WM"
+    },
     "shell",
     "editor",
     "terminal",
     //**HARDWARE**
-    "separator",
+    "break",
     "cpu",
     "gpu",
     "memory",
