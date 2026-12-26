@@ -27,7 +27,6 @@ Mostly for bar and mangowl
 - The movement is done by using the hjkl keys, that means, based on vim writing style.
 - The primary key is SUPER
 - Shortcuts are explain in detail on section 2.3
-
 ### 0.4 Apps
 
 Each configuration for an app must have it's own config files in a directory called `<app>`, where `<app>` is the name of the app for it .config files. Then it must be linked by a symlink into the `~/.config/` files. Each app must be in the `install.sh` so that it links automatically.
@@ -271,3 +270,7 @@ The status line should be similar looking to `terminal-mango` separated by arrow
   - There's should be three different colors: One from normal user, one from root, and one from ssh.
 + The second section prints the current working directory based from ~. If the directory is higher than ~, then the directory starts from root 
 + The third section indicates the git branch currently on the directory / workspace. If there's no git, then this section doesn't appears.
+
+## 4.3 Fastfetch
+
+Fastfetch was implemented manually. The modules are already selected

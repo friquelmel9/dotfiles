@@ -1,6 +1,5 @@
 {
-  "$schema":
-  "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
     "type": "file-raw",
     "source": "~/.config/fastfetch/logo.txt",
@@ -9,5 +8,30 @@
       "left": 1,
       "right": 3
     }
-  }
+  },
+  "modules": [ // Modules here: https://fastfetch.dev/modules/
+    "title",
+    "separator",
+    "os",
+    {
+      "condition": { "!system": "macOS" },
+      "type": "disk",
+      "key": "Lifetime",
+      "folders": "/",
+      "format": "{days} days"
+    },
+    "packages",
+    //**DESKTOPTERMINAL**
+    "separator",
+    "wm",
+    "shell",
+    "editor",
+    "terminal",
+    //**HARDWARE**
+    "separator",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk"
+  ]
 }
