@@ -13,6 +13,8 @@ CORE_DESKTOP_PKGS=(
     "mangowm"
     "waybar"
     "alacritty"
+    "fish"
+    "starship"
     "rofi"
     "swaync"
     "polkit-gnome"
