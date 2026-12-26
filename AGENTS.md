@@ -245,7 +245,14 @@ Add startship to listed tools to install
 
 Add the symlink implementation for fish, starship and alacritty.
 
-### 4.1 Commands appareance
+### 4.1 Alacritty
+
+In this step we are going to work towards the appareance of alacritty. 
+- Alacritty should follow the colors conventions from this file
+- Change the font from the first one to GeistMono Nerd Font.
+- Set the opacity to 0.85.
+
+### 4.2 Commands appareance
 
 For the terminal, consider the reference to `terminal-mango` and `devaslife-terminal` inside `sources/references`. We are working specifically on the appareance for the terminal. 
 
@@ -256,7 +263,7 @@ Each line of command consists of three sections:
 
 The specifics are in the next subheaders, but consider that these follows colors conventiion from the file.
 
-#### 4.1.1 Status Line
+#### 4.2.1 Status Line
 
 The status line should be similar looking to `terminal-mango` separated by arrow in the form of >, but the appareance of the arrow should be similar to the separators in `devaslife-terminal`. Each section must have a different color
 

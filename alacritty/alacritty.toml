@@ -10,7 +10,7 @@ WINIT_X11_SCALE_FACTOR = "1.0"
 dimensions = { columns = 100, lines = 30 }
 dynamic_padding = true
 decorations = "Full"
-opacity = 0.8
+opacity = 0.85
 title = "Alacritty@CachyOS"
 class = { instance = "Alacritty", general = "Alacritty" }
 decorations_theme_variant = "Dark"
@@ -20,38 +20,61 @@ history = 10000
 multiplier = 3
 
 [font]
-normal = { family = "monospace", style = "Regular" }
-bold = { family = "monospace", style = "Bold" }
-italic = { family = "monospace", style = "Italic" }
-bold_italic = { family = "monospace", style = "Bold Italic" }
+normal = { family = "GeistMono Nerd Font", style = "Regular" }
+bold = { family = "GeistMono Nerd Font", style = "Bold" }
+italic = { family = "GeistMono Nerd Font", style = "Italic" }
+bold_italic = { family = "GeistMono Nerd Font", style = "Bold Italic" }
 size = 12.0
 
 [colors]
 draw_bold_text_with_bright_colors = true
 
+# Warm Umber & Burnt Orange (canonical tokens from theme/palette.toml)
 [colors.primary]
-background = "0x2E3440"
-foreground = "0xD8DEE9"
+background = "#1C1611"        # bg.base
+foreground = "#F2E5C6"        # fg.primary
+dim_foreground = "#C7B698"    # fg.secondary
+bright_foreground = "#FAF4E8" # fg.white
+
+[colors.cursor]
+text = "#1C1611"              # bg.base
+cursor = "#F09B4E"            # orange.soft
+
+[colors.vi_mode_cursor]
+text = "#1C1611"              # bg.base
+cursor = "#E86A17"            # orange.strong
+
+[colors.search.matches]
+foreground = "#1C1611"        # fg.on_orange
+background = "#E2B154"        # accents.yellow
+
+[colors.search.focused_match]
+foreground = "#1C1611"        # fg.on_orange
+background = "#E07D28"        # orange.fill
+
+[colors.selection]
+text = "CellForeground"
+background = "#4A2D18"        # orange.tint
 
 [colors.normal]
-black = "0x3B4252"
-red = "0xBF616A"
-green = "0xA3BE8C"
-yellow = "0xEBCB8B"
-blue = "0x81A1C1"
-magenta = "0xB48EAD"
-cyan = "0x88C0D0"
-white = "0xE5E9F0"
+black = "#3B2E24"             # bg.muted
+red = "#C94A38"               # accents.red
+green = "#7DA87B"             # accents.green_text
+yellow = "#E2B154"            # accents.yellow
+blue = "#7E97A6"              # accents.blue
+magenta = "#D9788C"           # accents.pink_accent
+cyan = "#6D9490"              # accents.teal
+white = "#E6D3B3"             # fg.icon
 
 [colors.bright]
-black = "0x4C566A"
-red = "0xBF616A"
-green = "0xA3BE8C"
-yellow = "0xEBCB8B"
-blue = "0x81A1C1"
-magenta = "0xB48EAD"
-cyan = "0x8FBCBB"
-white = "0xECEFF4"
+black = "#C7B698"             # fg.secondary
+red = "#C94A38"               # accents.red
+green = "#7DA87B"             # accents.green_text
+yellow = "#F09B4E"            # orange.soft
+blue = "#7E97A6"              # accents.blue
+magenta = "#D9788C"           # accents.pink_accent
+cyan = "#6D9490"              # accents.teal
+white = "#FAF4E8"             # fg.white
 
 [selection]
 semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
