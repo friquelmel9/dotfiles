@@ -21,8 +21,7 @@
 @define-color blue #7E97A6;
 
 * {
-    /* `otf-font-awesome` is required to be installed for icons */
-    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-family: "GeistMono Nerd Font", sans-serif;
     font-size: 13px;
 }
 
@@ -151,7 +150,7 @@ button:hover {
     border-radius: 999px;
     background-color: @blue;
     color: @bg_base;
-    font-family: "Noto Sans", sans-serif;
+    font-family: "GeistMono Nerd Font", sans-serif;
     font-size: 11px;
     font-weight: bold;
 }
@@ -241,7 +240,7 @@ button:hover {
     border-radius: 999px;
     background-color: @bg_base;
     color: @fg_primary;
-    font-family: "MesloLGL Nerd Font", monospace;
+    font-family: "GeistMono Nerd Font", monospace;
     font-size: 12px;
 }
 
@@ -315,7 +314,7 @@ label:focus {
 
 /* Wifi pill */
 #network {
-    min-width: 10px;
+    min-width: 0px;
     min-height: 24px;
     padding: 0 8.5px;
     margin: 5px 0;
@@ -323,8 +322,8 @@ label:focus {
     border-radius: 999px;
     background-color: @bg_base;
     color: @fg_icon;
-    font-family: "MesloLGL Nerd Font Propo";
-    font-size: 12px;
+    font-family: "GeistMono Nerd Font Propo";
+    font-size: 18px;
 }
 
 #network:hover {
@@ -346,8 +345,8 @@ label:focus {
     border-radius: 999px;
     background-color: @bg_base;
     color: @fg_icon;
-    font-family: "MesloLGL Nerd Font Propo";
-    font-size: 12.5px;
+    font-family: "GeistMono Nerd Font Propo";
+    font-size: 14px;
 }
 
 #custom-notification:hover {
@@ -385,8 +384,8 @@ label:focus {
     margin: 4px 0;
     background-color: transparent;
     color: @fg_primary;
-    font-family: "MesloLGL Nerd Font Propo", "MesloLGL Nerd Font", monospace;
-    font-size: 12px;
+    font-family: "GeistMono Nerd Font Propo", "GeistMono Nerd Font", monospace;
+    font-size: 13px;
 }
 
 #pulseaudio.volume:hover {
@@ -405,7 +404,7 @@ label:focus {
     border-left: 1px solid alpha(@bg_muted, 0.8);
     background-color: transparent;
     color: @fg_icon;
-    font-family: "MesloLGL Nerd Font Propo";
+    font-family: "GeistMono Nerd Font Propo";
     font-size: 12.5px;
 }
 
@@ -427,8 +426,8 @@ label:focus {
     border-radius: 999px;
     background-color: @bg_base;
     color: @fg_icon;
-    font-family: "MesloLGL Nerd Font Propo";
-    font-size: 12.5px;
+    font-family: "GeistMono Nerd Font Propo";
+    font-size: 15px;
 }
 
 #custom-power:hover {

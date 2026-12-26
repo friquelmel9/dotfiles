@@ -140,7 +140,7 @@ button.power-pill {{
     border: 1px solid {p["bg_muted"]};
     background-color: {p["bg_base"]};
     color: {p["fg_icon"]};
-    font-family: "MesloLGL Nerd Font Propo", "MesloLGL Nerd Font", monospace;
+    font-family: "GeistMono Nerd Font Propo", "GeistMono Nerd Font", monospace;
     font-size: 16px;
     transition: border-color 120ms ease, color 120ms ease;
 }}
@@ -159,7 +159,7 @@ button.power-pill.poweroff:focus {{
 
 label.power-label {{
     color: {p["fg_secondary"]};
-    font-family: "MesloLGL Nerd Font", sans-serif;
+    font-family: "GeistMono Nerd Font", sans-serif;
     font-size: 11px;
 }}
 """

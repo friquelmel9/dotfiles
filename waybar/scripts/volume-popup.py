@@ -209,7 +209,7 @@ button#mute-button {{
     all: unset;
     min-width: 22px;
     color: {p["fg_icon"]};
-    font-family: "MesloLGL Nerd Font Propo", "MesloLGL Nerd Font", monospace;
+    font-family: "GeistMono Nerd Font Propo", "GeistMono Nerd Font", monospace;
     font-size: 14px;
     padding: 2px 4px;
     border-radius: 4px;
@@ -267,7 +267,7 @@ scale#volume-scale.muted slider {{
 label#volume-percent {{
     min-width: 38px;
     color: {p["fg_primary"]};
-    font-family: "MesloLGL Nerd Font", monospace;
+    font-family: "GeistMono Nerd Font", monospace;
     font-size: 12px;
     font-weight: bold;
 }}
