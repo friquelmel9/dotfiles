@@ -9,6 +9,7 @@ DEFAULT_APPS=(
     "fish"
     "mango"
     "noctalia"
+    "starship"
     "swaync"
     "waybar"
 )

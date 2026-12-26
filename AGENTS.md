@@ -8,7 +8,7 @@ As an agent you must follow the guide in this AGENTS.md file.
 
 ### 0.1 Fonts
 
-- Use the nerd font ttf-meslo-nerd.
+- Use the GeistMono Nerd Font
 
 ### 0.2 Visuals
 
@@ -158,7 +158,6 @@ The idea is to have the following widgets in order left to right. The elements i
   - Actively run apps that doesn't close (I don't know the term), for example, vesktop still runs even if there's no window open. If vesktop is open, then the icon shows 
 
 - **Rigth**:
-  - Wifi symbol that indicates if there's connection. 
   - Notification widget
   - A pill that includes the following:
     - Volume Indicator (the symbol and volume percentage)
@@ -230,3 +229,38 @@ This pill contains only a power off button. When pressed, a little section with 
   - Sleep mode
   - Turn Off mode
 Each button should have the same pill form as the other one-text pills (such as notifications) but with a bottom text outside out of the pill indicating the usage. The menu is popped like the volume indicator.
+
+## 4.0 Terminal
+
+For the terminal, the tools are:
+- Fish
+- Starship
+- Alacritty
+
+#### 4.0.1 Starship
+
+Add startship to listed tools to install
+
+#### 4.0.2
+
+Add the symlink implementation for fish, starship and alacritty.
+
+### 4.1 Commands appareance
+
+For the terminal, consider the reference to `terminal-mango` and `devaslife-terminal` inside `sources/references`. We are working specifically on the appareance for the terminal. 
+
+Each line of command consists of three sections:
+- Status line: Includes information about the current user and pc, git branch and working directory
+- Information line: In the same line as the status but on the right side, includes information about the enviroment context
+- Input line: Includes the logo of the current setup.
+
+The specifics are in the next subheaders, but consider that these follows colors conventiion from the file.
+
+#### 4.1.1 Status Line
+
+The status line should be similar looking to `terminal-mango` separated by arrow in the form of >, but the appareance of the arrow should be similar to the separators in `devaslife-terminal`. Each section must have a different color
+
++ First a section that indicates the current user and device name (example: friquelmel@mangOS-PC). 
+  - There's should be three different colors: One from normal user, one from root, and one from ssh.
++ The second section prints the current working directory based from ~. If the directory is higher than ~, then the directory starts from root 
++ The third section indicates the git branch currently on the directory / workspace. If there's no git, then this section doesn't appears.
