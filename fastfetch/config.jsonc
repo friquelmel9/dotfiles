@@ -44,13 +44,17 @@
       "key": "WM"
     },
     "shell",
-    "editor",
     "terminal",
+    "editor",
     //**HARDWARE**
     "break",
     "cpu",
     "gpu",
     "memory",
-    "disk"
+    "disk",
+    {
+      "type": "display",
+      "key": "Display"
+    }
   ]
 }
