@@ -259,7 +259,7 @@ In this step we are going to work towards the appareance of alacritty.
 For the terminal, consider the reference to `terminal-mango` and `devaslife-terminal` inside `sources/references`. We are working specifically on the appareance for the terminal. 
 
 Each line of command consists of three sections:
-- Status line: Includes information about the current user and pc, git branch and working directory
+- Status line: Includes information about the current user and pc, git branch and working directory. In the right side includes relevant information.
 - Input line: Includes the logo of the current setup.
 
 The specifics are in the next subheaders, but consider that these follows colors conventiion from the file.
@@ -274,6 +274,10 @@ The status line should follow: `[<user>@<pcname> <wd>] <gitsymbol> <git branch>`
   - pink if is SSH
 - `<wd>` is the current working directory. It must start from ~, except if it's higher, then it must start from root
 - `gitsymbol` is the git symbol from the nerd font and `<git branch>` is the current branch. If the directory doesn't have a git, then both of these doesn't show
+
+From the right side, the line should follow `<cmd-duration> <status>`
+  - `<cmd-duration>`: Indicates the duration for commands that takes more than two seconds
+  - `<status>`: Indicates a non-zero exitt code. Use terracotta color
 
 #### 4.2.2 Input Line
 

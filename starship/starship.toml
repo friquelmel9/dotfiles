@@ -4,7 +4,7 @@ palette = "warm_umber"
 
 # Keep a clean line break between status line (line 1) and input line (line 2).
 # Step 4.2.1 configures the status line:
-#   [<user>@<pcname> <wd>] <gitsymbol> <git branch>
+#   [<user>@<pcname> <wd>] <gitsymbol> <git branch>          <cmd-duration> <status>
 # Step 4.2.2 adds the curved connector (╭─ / ╰─) and distro logo on the input line.
 format = """
 [╭─](fg:fg_secondary)\
@@ -15,6 +15,9 @@ ${custom.user_root}\
 $directory\
 [\\]](fg:fg_secondary)\
 $git_branch\
+$fill\
+$cmd_duration\
+$status\
 $line_break\
 [╰─](fg:fg_secondary)\
 $os\
@@ -97,6 +100,22 @@ format = ' [$path]($style)[$read_only]($read_only_style)'
 symbol = " "
 style = "fg:orange_soft bold"
 format = ' [$symbol$branch]($style)'
+
+# --- Section 3b: Right side of status line (<cmd-duration> <status>) ---
+
+[fill]
+symbol = " "
+
+[cmd_duration]
+min_time = 2000
+style = "fg:yellow"
+format = "[$duration]($style)"
+
+[status]
+disabled = false
+symbol = " "
+style = "fg:red bold"
+format = " [$symbol$status]($style)"
 
 # --- Section 4: Input line distro logo (replaces right arrow) ---
 # Uses Nerd Font distro glyphs from Starship's preset. CachyOS does not have
