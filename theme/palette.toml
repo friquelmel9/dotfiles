@@ -40,3 +40,4 @@ yellow      = "#E2B154" # Warm ochre: warnings, strings, search match
 red         = "#C94A38" # Terracotta red: urgent windows, errors
 teal        = "#6D9490" # Muted teal: ANSI cyan, LSP info
 blue        = "#7E97A6" # Warm slate blue: ANSI blue, secondary links
+purple      = "#B088B8" # Dusty purple: root user@host indicator

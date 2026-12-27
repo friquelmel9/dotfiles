@@ -50,6 +50,7 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
 | Dark Green / Sage | `accents.green_dark` / `accents.green_text` | `#3E6B48` / `#7DA87B` | Badges/overlays (dark), code/ANSI green (sage) |
 | Pink (Accent / Dark) | `accents.pink_accent` / `accents.pink_dark` | `#D9788C` / `#9E475B` | Special tags/keywords, rose fills |
 | Ochre / Terracotta / Teal / Slate | `accents.yellow` / `red` / `teal` / `blue` | `#E2B154` / `#C94A38` / `#6D9490` / `#7E97A6` | Warnings, urgent/errors, ANSI cyan & blue |
+| Purple | `accents.purple` | `#B088B8` | Root `user@host` indicator in terminal prompt |
 
 ## 1. Previous Instructions
 
@@ -259,20 +260,29 @@ For the terminal, consider the reference to `terminal-mango` and `devaslife-term
 
 Each line of command consists of three sections:
 - Status line: Includes information about the current user and pc, git branch and working directory
-- Information line: In the same line as the status but on the right side, includes information about the enviroment context
 - Input line: Includes the logo of the current setup.
 
 The specifics are in the next subheaders, but consider that these follows colors conventiion from the file.
 
 #### 4.2.1 Status Line
 
-The status line should be similar looking to `terminal-mango` separated by arrow in the form of >, but the appareance of the arrow should be similar to the separators in `devaslife-terminal`. Each section must have a different color
+The status line should follow: `[<user>@<pcname> <wd>] <gitsymbol> <git branch>`
 
-+ First a section that indicates the current user and device name (example: friquelmel@mangOS-PC). 
-  - There's should be three different colors: One from normal user, one from root, and one from ssh.
-+ The second section prints the current working directory based from ~. If the directory is higher than ~, then the directory starts from root 
-+ The third section indicates the git branch currently on the directory / workspace. If there's no git, then this section doesn't appears.
+- `<user>@<pcname>` is the current user and pc name. It should have three colors: 
+  - green if is a normal user
+  - purple if it's root
+  - pink if is SSH
+- `<wd>` is the current working directory. It must start from ~, except if it's higher, then it must start from root
+- `gitsymbol` is the git symbol from the nerd font and `<git branch>` is the current branch. If the directory doesn't have a git, then both of these doesn't show
+
+#### 4.2.2 Input Line
+
+The input line should have the curved line that connects the status line and input line, similar looking to the one in `terminal-mango`. 
+
+Then, at the end of the line (currently a rightarrow) should be the logo of the current distribution (using nerd-font). If the logo is not available, then it should be the linux logo or penguin if doesn't exist.
 
 ## 4.3 Fastfetch
 
 Fastfetch was implemented manually. The modules are already selected
+
+

@@ -3,17 +3,21 @@
 palette = "warm_umber"
 
 # Keep a clean line break between status line (line 1) and input line (line 2).
-# Step 4.1.1 configures only the status line; 4.1.2 (right info) and 4.1.3 (input)
-# will extend this format later.
+# Step 4.2.1 configures the status line:
+#   [<user>@<pcname> <wd>] <gitsymbol> <git branch>
+# Step 4.2.2 adds the curved connector (╭─ / ╰─) and distro logo on the input line.
 format = """
+[╭─](fg:fg_secondary)\
+[\\[](fg:fg_secondary)\
 ${custom.user_normal}\
 ${custom.user_ssh}\
 ${custom.user_root}\
 $directory\
+[\\]](fg:fg_secondary)\
 $git_branch\
-[](fg:prev_bg)\
 $line_break\
-$character\
+[╰─](fg:fg_secondary)\
+$os\
 """
 
 [palettes.warm_umber]
@@ -41,34 +45,35 @@ yellow      = "#E2B154"
 red         = "#C94A38"
 teal        = "#6D9490"
 blue        = "#7E97A6"
+purple      = "#B088B8"
 
-# --- Section 1: user@host (distinct colors for normal, ssh, and root) ---
+# --- Section 1: user@pcname (green = normal, purple = root, pink = SSH) ---
 
 [custom.user_normal]
-description = "Local non-root user@host"
+description = "Local non-root user@pcname"
 when = 'test "$(id -u)" -ne 0 && test -z "$SSH_CONNECTION" && test -z "$SSH_CLIENT" && test -z "$SSH_TTY"'
 command = 'printf "%s@%s" "$(id -un)" "$(uname -n)"'
 shell = ["sh"]
-style = "bg:green_dark fg:fg_primary bold"
-format = '[](fg:green_dark)[ $output ]($style)[](fg:green_dark bg:bg_muted)'
+style = "fg:green_text bold"
+format = '[$output]($style)'
 
 [custom.user_ssh]
-description = "SSH non-root user@host"
+description = "SSH non-root user@pcname"
 when = 'test "$(id -u)" -ne 0 && { test -n "$SSH_CONNECTION" || test -n "$SSH_CLIENT" || test -n "$SSH_TTY"; }'
 command = 'printf "%s@%s" "$(id -un)" "$(uname -n)"'
-shell = ["sh", "-c"]
-style = "bg:teal fg:bg_base bold"
-format = '[](fg:teal)[ $output ]($style)[](fg:teal bg:bg_muted)'
+shell = ["sh"]
+style = "fg:pink_accent bold"
+format = '[$output]($style)'
 
 [custom.user_root]
-description = "Root user@host"
+description = "Root user@pcname"
 when = 'test "$(id -u)" -eq 0'
 command = 'printf "%s@%s" "$(id -un)" "$(uname -n)"'
-shell = ["sh", "-c"]
-style = "bg:red fg:fg_white bold"
-format = '[](fg:red)[ $output ]($style)[](fg:red bg:bg_muted)'
+shell = ["sh"]
+style = "fg:purple bold"
+format = '[$output]($style)'
 
-# Disable built-in username/hostname so they don't duplicate custom user@host.
+# Disable built-in username/hostname so they don't duplicate custom user@pcname.
 [username]
 disabled = true
 
@@ -80,16 +85,90 @@ disabled = true
 [directory]
 home_symbol = "~"
 truncate_to_repo = false
-truncation_length = 4
-truncation_symbol = "…/"
-style = "bg:bg_muted fg:fg_primary bold"
+truncation_length = 0
+style = "fg:yellow bold"
 read_only = " 󰌾"
-read_only_style = "bg:bg_muted fg:yellow"
-format = '[ $path ]($style)[$read_only]($read_only_style)'
+read_only_style = "fg:red"
+format = ' [$path]($style)[$read_only]($read_only_style)'
 
 # --- Section 3: Git branch (hidden outside git repositories) ---
 
 [git_branch]
 symbol = " "
-style = "bg:orange_fill fg:on_orange bold"
-format = '[](fg:bg_muted bg:orange_fill)[ $symbol$branch ]($style)'
+style = "fg:orange_soft bold"
+format = ' [$symbol$branch]($style)'
+
+# --- Section 4: Input line distro logo (replaces right arrow) ---
+# Uses Nerd Font distro glyphs from Starship's preset. CachyOS does not have
+# an official Nerd Font glyph yet, so it falls back to the Linux penguin ().
+
+[character]
+disabled = true
+
+[os]
+disabled = false
+style = "fg:fg_icon"
+format = "[$symbol]($style)"
+
+[os.symbols]
+AIX = " "
+AlmaLinux = " "
+Alpaquita = " "
+Alpine = " "
+ALTLinux = " "
+Amazon = " "
+Android = " "
+AOSC = " "
+Arch = " "
+Artix = " "
+Bazzite = " "
+Bluefin = " "
+CachyOS = " "
+CentOS = " "
+Debian = " "
+DragonFly = " "
+Elementary = " "
+Emscripten = " "
+EndeavourOS = " "
+Fedora = " "
+FreeBSD = " "
+Garuda = " "
+Gentoo = " "
+HardenedBSD = "󰞌 "
+Hurd = " "
+Illumos = " "
+InstantOS = " "
+Ios = "󰀷 "
+Kali = " "
+KDENeon = " "
+Linux = " "
+Mabox = " "
+Macos = " "
+Manjaro = " "
+Mariner = " "
+MidnightBSD = " "
+Mint = " "
+NetBSD = " "
+NixOS = " "
+Nobara = " "
+OpenBSD = " "
+OpenCloudOS = " "
+openEuler = " "
+openSUSE = " "
+OracleLinux = "󰺡 "
+PikaOS = " "
+Pop = " "
+Raspbian = " "
+Redhat = "󱄛 "
+RedHatEnterprise = "󱄛 "
+Redox = "󰀘 "
+RockyLinux = " "
+Solus = " "
+SUSE = " "
+Ubuntu = " "
+Ultramarine = " "
+Unknown = " "
+Uos = " "
+Void = " "
+Windows = "󰍲 "
+Zorin = " "
