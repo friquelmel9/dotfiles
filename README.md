@@ -36,7 +36,7 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] Fish 
   - [x] Alacritty and Starship Appareance
   - [x] Status line and commands appareance 
-  - [ ] Fastfetch
+  - [x] Fastfetch
   - [ ] Input line
 - [ ] 0.5 App Manager
   - [ ] Rofi
