@@ -296,3 +296,8 @@ For the file manager, it concluded that it will be yazi. Implement yazi to be do
 ### 5.1 fzf
 
 Before implementing the file manager, we are going to implement fzf to use them later to search. Implement fzf to be included in the install.sh and app_insttall.sh, respectively
+
+#### 5.1.1 Appareance
+
+Now with fzf installed, implement the color palette and conventions mentioned in this file
+
