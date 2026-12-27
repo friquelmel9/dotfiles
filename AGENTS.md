@@ -285,8 +285,14 @@ The input line should have the curved line that connects the status line and inp
 
 Then, at the end of the line (currently a rightarrow) should be the logo of the current distribution (using nerd-font). If the logo is not available, then it should be the linux logo or penguin if doesn't exist.
 
-## 4.3 Fastfetch
+### 4.3 Fastfetch
 
 Fastfetch was implemented manually. The modules are already selected
 
+## 5.0 File Manager
 
+For the file manager, it concluded that it will be yazi. Implement yazi to be downloaded with the install.sh and app_install.sh, respectively. 
+
+### 5.1 fzf
+
+Before implementing the file manager, we are going to implement fzf to use them later to search. Implement fzf to be included in the install.sh and app_insttall.sh, respectively

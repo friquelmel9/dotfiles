@@ -47,6 +47,8 @@ SERVICES_PKGS=(
 
 USER_APPS_PKGS=(
     "obsidian"
+    "yazi"
+    "fzf"
     "neovim"
     "ticktick"
     "brave-bin"
@@ -71,7 +73,7 @@ Install and update main applications/services using yay (without editing configs
 Groups:
   core      Compositor, bar, terminal, launcher, notifications, lock, wallpaper, media
   services  Network, Bluetooth, audio, brightness, portals, keyring, display tool
-  apps      Obsidian, Neovim, TickTick, Brave, Vesktop, Steam
+  apps      Obsidian, Yazi, fzf, Neovim, TickTick, Brave, Vesktop, Steam
 
 Options:
   --dry-run   Resolve packages and print what would run without changing the system

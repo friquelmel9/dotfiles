@@ -38,14 +38,14 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] Status line and commands appareance 
   - [x] Fastfetch
   - [x] Input line
-- [ ] 0.5 App Manager
-  - [ ] Rofi
-  - [ ] Appareance
-- [ ] 0.6 File Manager
+- [ ] 0.5 File Manager
+  - [ ] fzf
   - [ ] Yazi 
   - [ ] Appareance
   - [ ] Configuration
-  - [ ] fzf
+- [ ] 0.6 App Manager
+  - [ ] Rofi
+  - [ ] Appareance
 - [ ] 0.8 Neovim
   - [ ] nvim 
   - [ ] Basic configuration

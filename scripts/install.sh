@@ -13,6 +13,8 @@ DEFAULT_APPS=(
     "swaync"
     "waybar"
     "fastfetch"
+    "yazi"
+    "fzf"
 )
 
 # Check whether a target path is already managed by git (either a symlink into
