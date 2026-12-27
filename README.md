@@ -32,12 +32,12 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] System Notifications
   - [ ] System Status (Internet, Volume, Mic, Bluetooth) (Partially Completed)
   - [x] Off button
-- [ ] 0.4 Terminal
+- [x] 0.4 Terminal
   - [x] Fish 
   - [x] Alacritty and Starship Appareance
   - [x] Status line and commands appareance 
   - [x] Fastfetch
-  - [ ] Input line
+  - [x] Input line
 - [ ] 0.5 App Manager
   - [ ] Rofi
   - [ ] Appareance
@@ -45,7 +45,8 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [ ] Yazi 
   - [ ] Appareance
   - [ ] Configuration
-- [ ] 0.7 Neovim
+  - [ ] fzf
+- [ ] 0.8 Neovim
   - [ ] nvim 
   - [ ] Basic configuration
   - [ ] Appareance
@@ -63,6 +64,7 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [ ] Bash Scripts to Install and Link
   - [ ] Wallpapers
   - [ ] Setup Images
+  - [ ] Delete Old Noctalia Configuration
 
 ## Tools used
 
