@@ -40,6 +40,5 @@ prepend_rules = [
 
 [plugin]
 prepend_previewers = [
-	{ mime = "image/*", run = "chafa" },
 	{ mime = "application/{,x-,vnd.}{zip,gzip,tar,bzip2,7z-compressed,rar,rar-compressed,xz,zstd,lzma,lz4,java-archive,compressed-tar,bzip-compressed-tar}", run = "ouch" },
 ]

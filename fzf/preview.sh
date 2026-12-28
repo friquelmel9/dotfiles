@@ -105,19 +105,27 @@ if is_pdf; then
     exit 0
 fi
 
-# Images (low-res inline preview via chafa; external viewer for full inspection)
+# Images (inline preview via Kitty icat; external viewer for full inspection)
 if is_image; then
     printf '[Image] Press Ctrl-O to open in imv\n'
-    if command -v chafa >/dev/null 2>&1; then
+    if [[ -n "${KITTY_WINDOW_ID:-}" ]] && command -v kitten >/dev/null 2>&1; then
         cols="${FZF_PREVIEW_COLUMNS:-60}"
         rows="${FZF_PREVIEW_LINES:-25}"
-        if (( rows > 4 )); then
-            rows=$(( rows - 3 ))
+        if [[ "$cols" =~ ^[0-9]+$ && "$rows" =~ ^[0-9]+$ ]]; then
+            cols=$((10#$cols))
+            rows=$((10#$rows))
+            if (( rows > 4 )); then
+                rows=$(( rows - 3 ))
+            fi
+        else
+            cols=60
+            rows=22
         fi
         printf '\n'
-        chafa --format=symbols --colors=full --symbols=block+border+space-wide-inverted --animate=off --size="${cols}x${rows}" -- "$target" 2>/dev/null || true
+        kitten icat --clear --transfer-mode=memory --unicode-placeholder --stdin=no --place="${cols}x${rows}@0x0" -- "$target" 2>/dev/null | sed '$d' | sed $'$s/$/\e[m/' || true
+    else
+        printf '\n'
     fi
-    printf '\n'
     preview_file_info
     exit 0
 fi
