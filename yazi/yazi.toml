@@ -1,5 +1,32 @@
-# Yazi configuration — AGENTS.md 5.2
+# Yazi configuration — AGENTS.md 5.2, 5.3
 
 [mgr]
 show_hidden = true
 linemode    = "size_and_mtime"
+
+[opener]
+edit = [
+	{ run = "nvim -- %s", desc = "Neovim", block = true, for = "unix" },
+]
+pdf = [
+	{ run = "zathura -- %s", desc = "Zathura", orphan = true, for = "unix" },
+]
+image = [
+	{ run = "imv -- %s", desc = "imv", orphan = true, for = "unix" },
+]
+
+[open]
+prepend_rules = [
+	# PDFs
+	{ mime = "application/pdf", use = [ "pdf", "reveal" ] },
+	{ url = "*.pdf", use = [ "pdf", "reveal" ] },
+
+	# Images
+	{ mime = "image/*", use = [ "image", "reveal" ] },
+
+	# Text & code
+	{ mime = "text/*", use = [ "edit", "reveal" ] },
+	{ mime = "inode/{,x-}empty", use = [ "edit", "reveal" ] },
+	{ mime = "application/{,x-,vnd.}{json,ld+json,xml,javascript,ecmascript,toml,yaml,sql,shellscript,wine-extension-ini,subrip}", use = [ "edit", "reveal" ] },
+	{ url = "*.{toml,json,jsonc,yaml,yml,xml,ini,conf,cfg,fish,sh,bash,zsh,lua,py,js,ts,jsx,tsx,rs,go,c,h,cpp,hpp,css,scss,html,md,txt,sql}", use = [ "edit", "reveal" ] },
+]

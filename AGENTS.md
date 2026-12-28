@@ -107,7 +107,8 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `swayidle`+`swaylock`: Screen-off lock with timers
   - `swaybg`: Wallpaper setter
   - `playerctl`: Media Keys 
-  - `7z/7zz`: extract files such as `.tar`, `.zip`...
+  - `ouch`: extract files such as `.tar`, `.zip`...
+  - `chafa`: Image rendering isnide erminal. In alacritty supports a low-res inline preview
 - There should be a bash script that install these applications using yay. Call it `app_install.sh`
   - It should ask beforehand if you want to install it
   - Install minimal dependencies for working
@@ -342,6 +343,8 @@ This colors are written in english, but must key-value into the color scheme def
 
 The color scheme should also be applied to the code previews. Define it using a `.tmTheme` file
 
+Implement `chafa` to see quick low-res inline image previews in fzf and yazi
+
 ### 5.3 Configuration
 
 In yazi, define to open files:
@@ -349,4 +352,5 @@ In yazi, define to open files:
 - `imv`: Images
 - `nvim`: text and code
 
+Current keybindings are the same. 
 
