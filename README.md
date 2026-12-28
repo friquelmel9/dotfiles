@@ -40,8 +40,8 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] Input line
 - [ ] 0.5 File Manager
   - [x] fzf
-  - [ ] Yazi 
-  - [ ] Appareance
+  - [x] Yazi 
+  - [x] Appareance
   - [ ] Configuration
 - [ ] 0.6 App Manager
   - [ ] Rofi

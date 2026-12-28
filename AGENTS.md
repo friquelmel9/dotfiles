@@ -107,6 +107,7 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `swayidle`+`swaylock`: Screen-off lock with timers
   - `swaybg`: Wallpaper setter
   - `playerctl`: Media Keys 
+  - `7z/7zz`: extract files such as `.tar`, `.zip`...
 - There should be a bash script that install these applications using yay. Call it `app_install.sh`
   - It should ask beforehand if you want to install it
   - Install minimal dependencies for working
@@ -337,6 +338,15 @@ Each file depending of the type should have different colors. Specifically:
 - Common files: yellowish-beige
 - Broken Symlinks / dummy entries: white text on terracotta red brackground
 
-This colors are written in english, but must key-value into the color scheme defined earlier. If a color defined here is not on the pallete, change it to the nearest color that is iin the color scheme
+This colors are written in english, but must key-value into the color scheme defined earlier. If a color defined here is not on the pallete, change it to the nearest color that is iin the color scheme. 
 
-This colors are written in english, but must key-value into the color scheme defined earlier. If a color defined here is not on the pallete, change it to the nearest color that is iin the color scheme.
+The color scheme should also be applied to the code previews. Define it using a `.tmTheme` file
+
+### 5.3 Configuration
+
+In yazi, define to open files:
+- `zathura`: Pdfs
+- `imv`: Images
+- `nvim`: text and code
+
+
