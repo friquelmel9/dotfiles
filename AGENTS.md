@@ -352,7 +352,8 @@ In yazi, define to open files:
 - `imv`: Images
 - `nvim`: text and code
 
-Current keybindings are the same. 
+Keybindings changes are:
+- `gi` to open lazygit in the current git's repository
 
 We are going to implement the plugins:
 - `chafa.yazi`: Previews image using chafa (installed in step 5.2)
