@@ -1,0 +1,5 @@
+# Yazi configuration — AGENTS.md 5.2
+
+[mgr]
+show_hidden = true
+linemode    = "size_and_mtime"

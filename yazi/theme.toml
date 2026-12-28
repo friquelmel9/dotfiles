@@ -205,13 +205,13 @@ rules = [
 	{ mime = "{audio,video}/*", fg = "#B088B8" },
 
 	# Archives
-	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#D9788C" },
+	{ mime = "application/{,x-,vnd.}{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#D9788C" },
 
 	# Documents
 	{ mime = "application/{pdf,doc,rtf}", fg = "#6D9490" },
 
 	# Empty files
-	{ mime = "inode/empty", fg = "#C7B698" },
+	{ mime = "inode/{,x-}empty", fg = "#C7B698" },
 
 	# Special files
 	{ url = "*", is = "orphan", bg = "#C94A38", fg = "#FAF4E8" },

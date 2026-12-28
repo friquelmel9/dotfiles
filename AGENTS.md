@@ -322,4 +322,21 @@ skip native pixel images preview for the moment.
 
 In yazi, first is going to implement theme.toml to configure the color scheme. The color scheme should follow the conventions defined in this file. 
 
+It also must follow the next properties:
+- Hidden files (.) should be showed always without the need to toggle it with .
+- Files should indicate at the right side (inside the section of the current files) the size and last edited date and time
 
+Each file depending of the type should have different colors. Specifically:
+- Directories: soft orange (bold; icons in strong orange)
+- Executables: sage green
+- Images: warm yellow
+- Audio / video: dusty purple
+- Archives (.zip, .tar, etc.): dusty pink
+- Documents (.pdf, .doc, .rtf): muted teal
+- Empty files: muted beige
+- Common files: yellowish-beige
+- Broken Symlinks / dummy entries: white text on terracotta red brackground
+
+This colors are written in english, but must key-value into the color scheme defined earlier. If a color defined here is not on the pallete, change it to the nearest color that is iin the color scheme
+
+This colors are written in english, but must key-value into the color scheme defined earlier. If a color defined here is not on the pallete, change it to the nearest color that is iin the color scheme.
