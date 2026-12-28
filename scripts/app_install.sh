@@ -12,7 +12,6 @@ set -euo pipefail
 CORE_DESKTOP_PKGS=(
     "mangowm"
     "waybar"
-    "alacritty"
     "kitty"
     "fish"
     "starship"
