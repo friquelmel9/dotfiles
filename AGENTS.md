@@ -99,6 +99,9 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `pipewire`+`wireplumber`+`pavucontrol`: Audio and volume
   - `brightnessctl`: Brigthness settings
   - `wlr-randr`+`gnome-keyring`+`xdg-desktop-portal`: Displays, keyring and portals
+    - `xdg-desktop-portal-gtk`: file pickers
+    - `xdg-desktop-portal-wlr`: screencast/screenshots
+    - `xdg-desktop-portal-termfilechooser`: terminal file chooser
   - `swaync`: Notification Daemon
   - `polkit-gnome`: Polkit GUI Agent
   - `cliphist`+`wl-clipboard`: Clipboard and clipboard history

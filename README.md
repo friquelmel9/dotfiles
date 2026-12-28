@@ -32,12 +32,13 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] System Notifications
   - [ ] System Status (Internet, Volume, Mic, Bluetooth) (Partially Completed)
   - [x] Off button
-- [x] 0.4 Terminal
+- [ ] 0.4 Terminal
   - [x] Fish 
   - [x] Alacritty and Starship Appareance
   - [x] Status line and commands appareance 
   - [x] Fastfetch
   - [x] Input line
+  - [ ] !Change to Kitty
 - [ ] 0.5 File Manager
   - [x] fzf
   - [x] Yazi 
