@@ -105,9 +105,19 @@ if is_pdf; then
     exit 0
 fi
 
-# Images (native pixel preview skipped; external viewer for visual inspection)
+# Images (low-res inline preview via chafa; external viewer for full inspection)
 if is_image; then
-    printf '[Image] Press Ctrl-O to open in imv\n\n'
+    printf '[Image] Press Ctrl-O to open in imv\n'
+    if command -v chafa >/dev/null 2>&1; then
+        cols="${FZF_PREVIEW_COLUMNS:-60}"
+        rows="${FZF_PREVIEW_LINES:-25}"
+        if (( rows > 4 )); then
+            rows=$(( rows - 3 ))
+        fi
+        printf '\n'
+        chafa --format=symbols --colors=full --symbols=block+border+space-wide-inverted --animate=off --size="${cols}x${rows}" -- "$target" 2>/dev/null || true
+    fi
+    printf '\n'
     preview_file_info
     exit 0
 fi

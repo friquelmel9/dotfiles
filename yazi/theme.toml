@@ -5,7 +5,8 @@
 # : Manager [[[
 
 [mgr]
-cwd = { fg = "#F09B4E", bold = true }
+cwd           = { fg = "#F09B4E", bold = true }
+syntect_theme = "~/.config/yazi/theme.tmTheme"
 
 # Find
 find_keyword  = { fg = "#1C1611", bg = "#E2B154", bold = true }

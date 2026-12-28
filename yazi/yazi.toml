@@ -30,3 +30,8 @@ prepend_rules = [
 	{ mime = "application/{,x-,vnd.}{json,ld+json,xml,javascript,ecmascript,toml,yaml,sql,shellscript,wine-extension-ini,subrip}", use = [ "edit", "reveal" ] },
 	{ url = "*.{toml,json,jsonc,yaml,yml,xml,ini,conf,cfg,fish,sh,bash,zsh,lua,py,js,ts,jsx,tsx,rs,go,c,h,cpp,hpp,css,scss,html,md,txt,sql}", use = [ "edit", "reveal" ] },
 ]
+
+[plugin]
+prepend_previewers = [
+	{ mime = "image/*", run = "chafa" },
+]

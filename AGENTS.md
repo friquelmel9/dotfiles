@@ -343,7 +343,7 @@ This colors are written in english, but must key-value into the color scheme def
 
 The color scheme should also be applied to the code previews. Define it using a `.tmTheme` file
 
-Implement `chafa` to see quick low-res inline image previews in fzf and yazi
+Implement `chafa` to see quick low-res inline image previews in fzf and yazi.
 
 ### 5.3 Configuration
 
