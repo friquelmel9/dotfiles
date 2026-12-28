@@ -32,22 +32,22 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] System Notifications
   - [ ] System Status (Internet, Volume, Mic, Bluetooth) (Partially Completed)
   - [x] Off button
-- [ ] 0.4 Terminal
+- [x] 0.4 Terminal
   - [x] Fish 
   - [x] Alacritty and Starship Appareance
   - [x] Status line and commands appareance 
   - [x] Fastfetch
   - [x] Input line
-  - [ ] !Change to Kitty
-- [ ] 0.5 File Manager
+  - [x] !Change to Kitty
+- [x] 0.5 File Manager
   - [x] fzf
   - [x] Yazi 
   - [x] Appareance
-  - [ ] Configuration
+  - [x] Configuration
 - [ ] 0.6 App Manager
   - [ ] Rofi
   - [ ] Appareance
-- [ ] 0.8 Neovim
+- [ ] 0.7 Neovim
   - [ ] nvim 
   - [ ] Basic configuration
   - [ ] Appareance
