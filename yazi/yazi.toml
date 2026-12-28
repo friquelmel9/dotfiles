@@ -14,6 +14,10 @@ pdf = [
 image = [
 	{ run = "imv -- %s", desc = "imv", orphan = true, for = "unix" },
 ]
+extract = [
+	{ run = "ouch decompress -- %s", desc = "Extract with ouch", block = true, for = "unix" },
+	{ run = "ouch decompress --here -- %s", desc = "Extract here with ouch", block = true, for = "unix" },
+]
 
 [open]
 prepend_rules = [
@@ -23,6 +27,9 @@ prepend_rules = [
 
 	# Images
 	{ mime = "image/*", use = [ "image", "reveal" ] },
+
+	# Archives
+	{ mime = "application/{,x-,vnd.}{zip,gzip,tar,bzip2,7z-compressed,rar,rar-compressed,xz,zstd,lzma,lz4,java-archive,compressed-tar,bzip-compressed-tar}", use = [ "extract", "reveal" ] },
 
 	# Text & code
 	{ mime = "text/*", use = [ "edit", "reveal" ] },
@@ -34,4 +41,5 @@ prepend_rules = [
 [plugin]
 prepend_previewers = [
 	{ mime = "image/*", run = "chafa" },
+	{ mime = "application/{,x-,vnd.}{zip,gzip,tar,bzip2,7z-compressed,rar,rar-compressed,xz,zstd,lzma,lz4,java-archive,compressed-tar,bzip-compressed-tar}", run = "ouch" },
 ]

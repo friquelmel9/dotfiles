@@ -75,3 +75,4 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
 - The slider from the volume has a big gap, so it's kind of hard to use the slider, because if you are not fast enough it dissapears.
 - The same for the off-buttons
 - Currenly there's a preview image for yazi and fzf, but because I use alacritty the image are not rendered properly (pixelated previews). I find them good enough for now, but may be a key argument to change terminal
+- When extracting from a compressed file, a lot of logs are written in screen. Search later if they can be erased

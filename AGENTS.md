@@ -354,3 +354,6 @@ In yazi, define to open files:
 
 Current keybindings are the same. 
 
+We are going to implement the plugins:
+- `chafa.yazi`: Previews image using chafa (installed in step 5.2)
+- `ouch.yazi`: Preview, compression of files and decompress using ouch

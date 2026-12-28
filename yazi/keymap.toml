@@ -1,0 +1,7 @@
+# Yazi keybindings — AGENTS.md 5.3
+# Default keybindings are unchanged; only adds `C` (unassigned by default) for ouch compression.
+
+[mgr]
+prepend_keymap = [
+	{ on = "C", run = "plugin ouch", desc = "Compress with ouch" },
+]
