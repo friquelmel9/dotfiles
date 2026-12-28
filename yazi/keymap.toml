@@ -1,0 +1,8 @@
+# Yazi keybindings — AGENTS.md 5.3
+# Default keybindings are unchanged; only adds unused keys (`C` for ouch, `gi` for lazygit).
+
+[mgr]
+prepend_keymap = [
+	{ on = "C", run = "plugin ouch", desc = "Compress with ouch" },
+	{ on = [ "g", "i" ], run = "shell 'lazygit' --block", desc = "Open lazygit" },
+]

@@ -99,6 +99,9 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `pipewire`+`wireplumber`+`pavucontrol`: Audio and volume
   - `brightnessctl`: Brigthness settings
   - `wlr-randr`+`gnome-keyring`+`xdg-desktop-portal`: Displays, keyring and portals
+    - `xdg-desktop-portal-gtk`: file pickers
+    - `xdg-desktop-portal-wlr`: screencast/screenshots
+    - `xdg-desktop-portal-termfilechooser`: terminal file chooser
   - `swaync`: Notification Daemon
   - `polkit-gnome`: Polkit GUI Agent
   - `cliphist`+`wl-clipboard`: Clipboard and clipboard history
@@ -107,6 +110,8 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `swayidle`+`swaylock`: Screen-off lock with timers
   - `swaybg`: Wallpaper setter
   - `playerctl`: Media Keys 
+  - `ouch`: extract files such as `.tar`, `.zip`...
+  - `chafa`: Image rendering isnide erminal. In alacritty supports a low-res inline preview
 - There should be a bash script that install these applications using yay. Call it `app_install.sh`
   - It should ask beforehand if you want to install it
   - Install minimal dependencies for working
@@ -317,3 +322,42 @@ The tools tto be used are:
 Open images and pfds in external viewer when visual inspection is needed. For this purpose you can use `zathura` in cases of pdf and `imv` for images.
 
 skip native pixel images preview for the moment.
+
+### 5.2 Appareance
+
+In yazi, first is going to implement theme.toml to configure the color scheme. The color scheme should follow the conventions defined in this file. 
+
+It also must follow the next properties:
+- Hidden files (.) should be showed always without the need to toggle it with .
+- Files should indicate at the right side (inside the section of the current files) the size and last edited date and time
+
+Each file depending of the type should have different colors. Specifically:
+- Directories: soft orange (bold; icons in strong orange)
+- Executables: sage green
+- Images: warm yellow
+- Audio / video: dusty purple
+- Archives (.zip, .tar, etc.): dusty pink
+- Documents (.pdf, .doc, .rtf): muted teal
+- Empty files: muted beige
+- Common files: yellowish-beige
+- Broken Symlinks / dummy entries: white text on terracotta red brackground
+
+This colors are written in english, but must key-value into the color scheme defined earlier. If a color defined here is not on the pallete, change it to the nearest color that is iin the color scheme. 
+
+The color scheme should also be applied to the code previews. Define it using a `.tmTheme` file
+
+Implement `chafa` to see quick low-res inline image previews in fzf and yazi.
+
+### 5.3 Configuration
+
+In yazi, define to open files:
+- `zathura`: Pdfs
+- `imv`: Images
+- `nvim`: text and code
+
+Keybindings changes are:
+- `gi` to open lazygit in the current git's repository
+
+We are going to implement the plugins:
+- `chafa.yazi`: Previews image using chafa (installed in step 5.2)
+- `ouch.yazi`: Preview, compression of files and decompress using ouch

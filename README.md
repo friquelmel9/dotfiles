@@ -32,16 +32,17 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] System Notifications
   - [ ] System Status (Internet, Volume, Mic, Bluetooth) (Partially Completed)
   - [x] Off button
-- [x] 0.4 Terminal
+- [ ] 0.4 Terminal
   - [x] Fish 
   - [x] Alacritty and Starship Appareance
   - [x] Status line and commands appareance 
   - [x] Fastfetch
   - [x] Input line
+  - [ ] !Change to Kitty
 - [ ] 0.5 File Manager
-  - [ ] fzf
-  - [ ] Yazi 
-  - [ ] Appareance
+  - [x] fzf
+  - [x] Yazi 
+  - [x] Appareance
   - [ ] Configuration
 - [ ] 0.6 App Manager
   - [ ] Rofi
@@ -74,3 +75,5 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
 
 - The slider from the volume has a big gap, so it's kind of hard to use the slider, because if you are not fast enough it dissapears.
 - The same for the off-buttons
+- Currenly there's a preview image for yazi and fzf, but because I use alacritty the image are not rendered properly (pixelated previews). I find them good enough for now, but may be a key argument to change terminal
+- When extracting from a compressed file, a lot of logs are written in screen. Search later if they can be erased
