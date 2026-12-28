@@ -39,7 +39,7 @@ Dotfiles for Arch-Based distributions (used in Catchy and Arch).
   - [x] Fastfetch
   - [x] Input line
 - [ ] 0.5 File Manager
-  - [ ] fzf
+  - [x] fzf
   - [ ] Yazi 
   - [ ] Appareance
   - [ ] Configuration

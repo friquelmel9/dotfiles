@@ -20,3 +20,6 @@
 --color=prompt:#E86A17:bold,pointer:#E86A17:bold,marker:#7DA87B:bold
 --color=query:#F2E5C6:regular,ghost:#C7B698:dim,disabled:#C7B698:dim
 --color=info:#C7B698,spinner:#F09B4E,header:#E2B154,footer:#C7B698
+--preview="~/.config/fzf/preview.sh {}"
+--preview-window=right:60%:wrap
+--bind="ctrl-o:execute-silent(~/.config/fzf/preview.sh --open {})"
