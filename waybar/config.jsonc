@@ -230,7 +230,7 @@
         "tooltip-format-ethernet": "Ethernet\n{ifname}: {ipaddr}/{cidr}",
         "tooltip-format-disconnected": "Disconnected",
         "tooltip-format-disabled": "Wi-Fi disabled",
-        "on-click": "alacritty -e nmtui"
+        "on-click": "kitty -e nmtui"
     },
     "group/audio": {
         "orientation": "horizontal",

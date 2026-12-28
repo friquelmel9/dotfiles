@@ -83,6 +83,7 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - Keyboard max usage, minimize using the mouse.
   - Must be reliable
 - My linux workflow uses the following app/services:
+  - `kitty`: terminal
   - `mangowl`: Wayland compositor
   - `waybar`: Status bar
   - `obsidian`: Notetaking app
@@ -111,12 +112,13 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `swaybg`: Wallpaper setter
   - `playerctl`: Media Keys 
   - `ouch`: extract files such as `.tar`, `.zip`...
-  - `chafa`: Image rendering isnide erminal. In alacritty supports a low-res inline preview
 - There should be a bash script that install these applications using yay. Call it `app_install.sh`
   - It should ask beforehand if you want to install it
   - Install minimal dependencies for working
   - Should update already installed services
 - This step is before starting the modification of some apps in particular, so just have this considered, do not change any configuration of the applications right now. 
+
+Alacritty was used until step 5. From here to step 5, all alacritty mentions should be ignored or changed to work in kitty.
 
 ## 2.0 Mango Configuration
 
@@ -361,3 +363,23 @@ Keybindings changes are:
 We are going to implement the plugins:
 - `chafa.yazi`: Previews image using chafa (installed in step 5.2)
 - `ouch.yazi`: Preview, compression of files and decompress using ouch
+
+## x.1: Kitty 
+
+Because of the improvements found using kitty, we will use it instead of alacritty.
+
+### x.1.1 Kitty Configuration
+
+Port the alacritty.toml configuration of color scheme, geistmono nerd font, appareance, etc to kitty in file `kitty/kitty.conf`.
+
+Make also so that install.sh (or app_install.sh) links kitty to .config
+
+### x.1.2 Preview Images
+
+In yazi, preview images has been solved.
+
+In fzf, implement so that it doesn't use chafa anymore.
+
+### x.1.3 Removal of Alacritty
+
+Remove alacritty from both scripts, and add kitty into them.
