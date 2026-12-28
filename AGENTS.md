@@ -88,10 +88,12 @@ The canonical color palette lives in `theme/palette.toml` (**Warm Umber & Burnt 
   - `obsidian`: Notetaking app
   - `yazi`: File manager
   - `neovim`: IDE / Text editor
-  - `ticktick`: Task Manager
+  - `super-productivity`: Task manager
   - `brave`: Internet Browser
   - `vesktop`: Discord
   - `steam`: For gaming
+  - `zathura`: pdf viewer
+  - `imv`: Image viewer
   - `networkmanager`: Wifi and Internet Services.
   - `bluez`+`bluez-utils`: Bluetooth Services
   - `pipewire`+`wireplumber`+`pavucontrol`: Audio and volume
@@ -301,3 +303,17 @@ Before implementing the file manager, we are going to implement fzf to use them 
 
 Now with fzf installed, implement the color palette and conventions mentioned in this file
 
+#### 5.1.2 Preview
+
+Implement a `preview.sh` bash sript in `fzf` that makes a preview of the content in the file. This is a small MIME/extension. Then wire the file into fish via `FZF_CTRL_T_OPTS` and `FZF_ALT_C_OPTS` so preview shows automatically for file and directory searches.
+
+The tools tto be used are:
+- `bat`: Preview for text and code
+- `eza`: Preview for directories using `eza --tree --level=2 --color=always`
+- `jq`: Preview for json files colored using `jq -C .`
+- `file`: Preview for file fallback (binaries).
+- `pdftotext`: Preview for pdfs if supported.
+
+Open images and pfds in external viewer when visual inspection is needed. For this purpose you can use `zathura` in cases of pdf and `imv` for images.
+
+skip native pixel images preview for the moment.
