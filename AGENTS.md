@@ -361,3 +361,13 @@ Keybindings changes are:
 We are going to implement the plugins:
 - `chafa.yazi`: Previews image using chafa (installed in step 5.2)
 - `ouch.yazi`: Preview, compression of files and decompress using ouch
+
+## x.1: Kitty 
+
+Because of the improvements found using kitty, we will use it instead of alacritty.
+
+### x.1.1 Kitty Configuration
+
+Port the alacritty.toml configuration of color scheme, geistmono nerd font, appareance, etc to kitty in file `kitty/kitty.conf`.
+
+Make also so that install.sh (or app_install.sh) links kitty to .config

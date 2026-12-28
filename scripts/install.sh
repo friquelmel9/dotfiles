@@ -6,6 +6,7 @@ CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}"
 
 DEFAULT_APPS=(
     "alacritty"
+    "kitty"
     "fish"
     "mango"
     "noctalia"

@@ -13,6 +13,7 @@ CORE_DESKTOP_PKGS=(
     "mangowm"
     "waybar"
     "alacritty"
+    "kitty"
     "fish"
     "starship"
     "rofi"
