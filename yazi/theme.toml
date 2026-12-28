@@ -1,0 +1,258 @@
+# Yazi colorscheme — Warm Umber & Burnt Orange (theme/palette.toml)
+# Conventions: AGENTS.md 0.1 (GeistMono Nerd Font), 0.2 (subtle rounded feel), 0.5 (colorscheme)
+# Note: Background inherits Alacritty's #1C1611 (0.85 opacity + blur) via terminal default.
+
+# : Manager [[[
+
+[mgr]
+cwd = { fg = "#F09B4E", bold = true }
+
+# Find
+find_keyword  = { fg = "#1C1611", bg = "#E2B154", bold = true }
+find_position = { fg = "#D9788C", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { fg = "#6D9490", italic = true }
+
+# Marker
+marker_copied   = { fg = "#7DA87B", bg = "#7DA87B" }
+marker_cut      = { fg = "#C94A38", bg = "#C94A38" }
+marker_marked   = { fg = "#E2B154", bg = "#E2B154" }
+marker_selected = { fg = "#E86A17", bg = "#E86A17" }
+
+# Count
+count_copied   = { fg = "#1C1611", bg = "#7DA87B", bold = true }
+count_cut      = { fg = "#FAF4E8", bg = "#C94A38", bold = true }
+count_selected = { fg = "#1C1611", bg = "#E07D28", bold = true }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#3B2E24" }
+
+# : ]]]
+
+
+# : Indicator [[[
+
+[indicator]
+parent  = { fg = "#F2E5C6", bg = "#2E241C" }
+current = { fg = "#FAF4E8", bg = "#4A2D18", bold = true }
+preview = { fg = "#FAF4E8", bg = "#2E241C" }
+padding = { open = "▌", close = " " }
+
+# : ]]]
+
+
+# : Tabs [[[
+
+[tabs]
+active   = { fg = "#1C1611", bg = "#E07D28", bold = true }
+inactive = { fg = "#C7B698", bg = "#2E241C" }
+
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+# : ]]]
+
+
+# : Mode [[[
+
+[mode]
+normal_main = { fg = "#1C1611", bg = "#E07D28", bold = true }
+normal_alt  = { fg = "#F2E5C6", bg = "#2E241C" }
+
+select_main = { fg = "#1C1611", bg = "#E2B154", bold = true }
+select_alt  = { fg = "#F2E5C6", bg = "#2E241C" }
+
+unset_main = { fg = "#1C1611", bg = "#D9788C", bold = true }
+unset_alt  = { fg = "#F2E5C6", bg = "#2E241C" }
+
+# : ]]]
+
+
+# : Status bar [[[
+
+[status]
+overall   = { fg = "#F2E5C6", bg = "#241C16" }
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Permissions
+perm_sep   = { fg = "#3B2E24" }
+perm_type  = { fg = "#7E97A6" }
+perm_read  = { fg = "#E2B154" }
+perm_write = { fg = "#C94A38" }
+perm_exec  = { fg = "#7DA87B" }
+
+# Progress
+progress_label  = { fg = "#FAF4E8", bold = true }
+progress_normal = { fg = "#3E6B48", bg = "#2E241C" }
+progress_error  = { fg = "#C94A38", bg = "#2E241C" }
+
+# : ]]]
+
+
+# : Which [[[
+
+[which]
+cols            = 3
+mask            = { bg = "#241C16" }
+cand            = { fg = "#F09B4E", bold = true }
+rest            = { fg = "#C7B698" }
+desc            = { fg = "#F2E5C6" }
+separator       = "  "
+separator_style = { fg = "#3B2E24" }
+
+# : ]]]
+
+
+# : Confirmation [[[
+
+[confirm]
+border     = { fg = "#E86A17" }
+title      = { fg = "#F09B4E", bold = true }
+body       = { fg = "#F2E5C6" }
+list       = { fg = "#C7B698" }
+btn_yes    = { fg = "#1C1611", bg = "#E07D28", bold = true }
+btn_no     = { fg = "#F2E5C6", bg = "#2E241C" }
+btn_labels = [ "  [Y]es  ", "  (N)o  " ]
+
+# : ]]]
+
+
+# : Spotter [[[
+
+[spot]
+border   = { fg = "#E86A17" }
+title    = { fg = "#F09B4E", bold = true }
+tbl_col  = { fg = "#F09B4E", bg = "#4A2D18", bold = true }
+tbl_cell = { fg = "#FAF4E8", bg = "#2E241C" }
+
+# : ]]]
+
+
+# : Notification [[[
+
+[notify]
+title_info  = { fg = "#7DA87B", bold = true }
+title_warn  = { fg = "#E2B154", bold = true }
+title_error = { fg = "#C94A38", bold = true }
+
+# : ]]]
+
+
+# : Picker [[[
+
+[pick]
+border   = { fg = "#E86A17" }
+active   = { fg = "#FAF4E8", bg = "#4A2D18", bold = true }
+inactive = { fg = "#F2E5C6" }
+
+# : ]]]
+
+
+# : Input [[[
+
+[input]
+border   = { fg = "#E86A17" }
+title    = { fg = "#F09B4E", bold = true }
+value    = { fg = "#F2E5C6" }
+selected = { fg = "#FAF4E8", bg = "#4A2D18" }
+
+# : ]]]
+
+
+# : Completion [[[
+
+[cmp]
+border   = { fg = "#3B2E24" }
+active   = { fg = "#FAF4E8", bg = "#4A2D18", bold = true }
+inactive = { fg = "#F2E5C6" }
+
+# : ]]]
+
+
+# : Tasks [[[
+
+[tasks]
+border  = { fg = "#3B2E24" }
+title   = { fg = "#F09B4E", bold = true }
+hovered = { fg = "#FAF4E8", bg = "#4A2D18", bold = true }
+
+# : ]]]
+
+
+# : Help [[[
+
+[help]
+on      = { fg = "#F09B4E", bold = true }
+run     = { fg = "#7DA87B" }
+desc    = { fg = "#F2E5C6" }
+hovered = { fg = "#FAF4E8", bg = "#4A2D18", bold = true }
+footer  = { fg = "#C7B698", bg = "#241C16" }
+
+# : ]]]
+
+
+# : File-specific styles [[[
+
+[filetype]
+rules = [
+	# Images
+	{ mime = "image/*", fg = "#E2B154" },
+
+	# Media
+	{ mime = "{audio,video}/*", fg = "#B088B8" },
+
+	# Archives
+	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#D9788C" },
+
+	# Documents
+	{ mime = "application/{pdf,doc,rtf}", fg = "#6D9490" },
+
+	# Empty files
+	{ mime = "inode/empty", fg = "#C7B698" },
+
+	# Special files
+	{ url = "*", is = "orphan", bg = "#C94A38", fg = "#FAF4E8" },
+	{ url = "*", is = "exec", fg = "#7DA87B" },
+
+	# Dummy files
+	{ url = "*", is = "dummy", bg = "#C94A38", fg = "#FAF4E8" },
+	{ url = "*/", is = "dummy", bg = "#C94A38", fg = "#FAF4E8" },
+
+	# Fallback
+	{ url = "*/", fg = "#F09B4E", bold = true },
+	{ url = "*", fg = "#F2E5C6" },
+]
+
+# : ]]]
+
+
+# : Icons [[[
+
+[icon]
+# Keep special Nerd Font glyphs for named dirs, recolored to strong orange
+dirs = [
+	{ name = ".config",     text = "", fg = "#E86A17" },
+	{ name = ".git",        text = "", fg = "#E86A17" },
+	{ name = ".github",     text = "", fg = "#E86A17" },
+	{ name = ".npm",        text = "", fg = "#E86A17" },
+	{ name = "Desktop",     text = "", fg = "#E86A17" },
+	{ name = "Development", text = "", fg = "#E86A17" },
+	{ name = "Documents",   text = "󰈙", fg = "#E86A17" },
+	{ name = "Downloads",   text = "󰇚", fg = "#E86A17" },
+	{ name = "Library",     text = "󰂺", fg = "#E86A17" },
+	{ name = "Movies",      text = "󰎁", fg = "#E86A17" },
+	{ name = "Music",       text = "󰝚", fg = "#E86A17" },
+	{ name = "Pictures",    text = "󰋩", fg = "#E86A17" },
+	{ name = "Public",      text = "󰉌", fg = "#E86A17" },
+	{ name = "Templates",   text = "󰈢", fg = "#E86A17" },
+	{ name = "Videos",      text = "󰎁", fg = "#E86A17" },
+]
+prepend_conds = [
+	{ if = "dir & link", text = "", fg = "#E86A17" },
+	{ if = "dir", text = "", fg = "#E86A17" },
+]
+
+# : ]]]

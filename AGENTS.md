@@ -317,3 +317,9 @@ The tools tto be used are:
 Open images and pfds in external viewer when visual inspection is needed. For this purpose you can use `zathura` in cases of pdf and `imv` for images.
 
 skip native pixel images preview for the moment.
+
+### 5.2 Appareance
+
+In yazi, first is going to implement theme.toml to configure the color scheme. The color scheme should follow the conventions defined in this file. 
+
+
