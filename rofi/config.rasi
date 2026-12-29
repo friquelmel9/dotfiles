@@ -1,9 +1,9 @@
-/* Rofi configuration (AGENTS.md 6.0 & 6.1)
+/* Rofi configuration (AGENTS.md 6.0, 6.1 & 6.2)
  * Appearance lives in theme.rasi (Warm Umber & Burnt Orange).
  */
 
 configuration {
-    modes: "drun,run,window";
+    modes: "drun,run";
     font: "GeistMono Nerd Font 12";
     show-icons: true;
     icon-theme: "breeze-dark";
@@ -15,11 +15,11 @@ configuration {
     drun-match-fields: "name,generic,exec,categories,keywords";
     drun-show-actions: false;
 
-    display-drun: "";
+    display-drun: "󰀻";
     display-run: "";
-    display-window: "";
 
-    window-format: "{w}  {c}  {t}";
+    kb-mode-next: "Shift+Right,Control+Tab,Alt+t";
+
     disable-history: false;
     sort: false;
     cycle: true;

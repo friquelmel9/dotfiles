@@ -376,10 +376,29 @@ Make also so that install.sh (or app_install.sh) links kitty to .config
 
 ### x.1.2 Preview Images
 
-In yazi, preview images has been solved.
+In `yazi`, preview images has been solved.
 
-In fzf, implement so that it doesn't use chafa anymore.
+In `fzf`, implement so that it doesn't use chafa anymore.
 
 ### x.1.3 Removal of Alacritty
 
-Remove alacritty from both scripts, and add kitty into them.
+Remove `alacritty` from both scripts, and add `kitty` into them.
+
+## 6.0 Rofi (App manager)
+
+For the app manager, we are using rofi.
+
+### 6.1 Appareance
+
+Make rofi to:
+- Have the appareance of the color scheme defined in this file
+- Each app must have the icon with them
+- Apps definition (for example; brave shows "(Browser)" ) should appear
+
+### 6.2 Sections
+
+In rofi, it should be possible to selec between two types of searches
+- `drun`: Desktop applications launcher that reads `.desktop` files)
+- `run` Command runner that finds executables binaries in $PATH
+
+These should be represented by two buttons. By default, rofi opens in drun mode, but it can be changed using ALT+T.

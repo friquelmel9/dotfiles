@@ -59,20 +59,44 @@ inputbar {
     border-radius:    5px;
     padding:          8px 12px;
     spacing:          10px;
-    children:         [ "prompt", "entry" ];
+    children:         [ "textbox-prompt-icon", "entry", "mode-switcher" ];
 }
 
-prompt {
+textbox-prompt-icon {
+    expand:         false;
+    content:        "";
     text-color:     @fg-icon;
     vertical-align: 0.5;
 }
 
 entry {
+    expand:            true;
     text-color:        @fg-primary;
-    placeholder:       "Search apps...";
+    placeholder:       "Search...";
     placeholder-color: @fg-secondary;
     cursor:            text;
     vertical-align:    0.5;
+}
+
+mode-switcher {
+    expand:  false;
+    spacing: 6px;
+}
+
+button {
+    expand:           false;
+    padding:          4px 10px;
+    border-radius:    5px;
+    background-color: @bg-elevated;
+    text-color:       @fg-icon;
+    vertical-align:   0.5;
+    horizontal-align: 0.5;
+    cursor:           pointer;
+}
+
+button selected {
+    background-color: @orange-fill;
+    text-color:       @fg-on-orange;
 }
 
 message {
