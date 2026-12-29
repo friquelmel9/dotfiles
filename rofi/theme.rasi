@@ -1,0 +1,155 @@
+/* Canonical palette from theme/palette.toml (Warm Umber & Burnt Orange)
+ * bg.base       #1C1611 | bg.surface   #241C16 | bg.elevated #2E241C | bg.muted #3B2E24
+ * fg.primary    #F2E5C6 | fg.secondary #C7B698 | fg.icon     #E6D3B3 | fg.on_orange #1C1611
+ * orange.strong #E86A17 | orange.fill  #E07D28 | orange.soft #F09B4E | orange.tint #4A2D18
+ * red           #C94A38 | yellow       #E2B154 | green_text  #7DA87B
+ *
+ * Conventions (AGENTS.md 0.1, 0.2, 0.5):
+ * - Font: GeistMono Nerd Font
+ * - Transparency: 95% opaque (#1C1611F2)
+ * - Corner radius: 5px
+ */
+
+* {
+    bg-base:       #1C1611F2;
+    bg-base-solid: #1C1611;
+    bg-surface:    #241C16;
+    bg-elevated:   #2E241C;
+    bg-muted:      #3B2E24;
+
+    fg-primary:    #F2E5C6;
+    fg-secondary:  #C7B698;
+    fg-icon:       #E6D3B3;
+    fg-on-orange:  #1C1611;
+
+    orange-strong: #E86A17;
+    orange-fill:   #E07D28;
+    orange-soft:   #F09B4E;
+    orange-tint:   #4A2D18;
+
+    accent-red:    #C94A38;
+    accent-yellow: #E2B154;
+    accent-green:  #7DA87B;
+
+    background-color: transparent;
+    text-color:       @fg-primary;
+    border-color:     @bg-muted;
+}
+
+window {
+    width:            560px;
+    location:         center;
+    anchor:           center;
+    background-color: @bg-base;
+    border:           2px;
+    border-color:     @orange-strong;
+    border-radius:    5px;
+    padding:          14px;
+}
+
+mainbox {
+    spacing:  10px;
+    children: [ "inputbar", "message", "listview" ];
+}
+
+inputbar {
+    background-color: @bg-surface;
+    border:           1px;
+    border-color:     @bg-muted;
+    border-radius:    5px;
+    padding:          8px 12px;
+    spacing:          10px;
+    children:         [ "prompt", "entry" ];
+}
+
+prompt {
+    text-color:     @fg-icon;
+    vertical-align: 0.5;
+}
+
+entry {
+    text-color:        @fg-primary;
+    placeholder:       "Search apps...";
+    placeholder-color: @fg-secondary;
+    cursor:            text;
+    vertical-align:    0.5;
+}
+
+message {
+    background-color: @bg-surface;
+    border:           1px;
+    border-color:     @bg-muted;
+    border-radius:    5px;
+    padding:          6px 10px;
+}
+
+textbox {
+    text-color: @fg-secondary;
+}
+
+listview {
+    columns:       1;
+    lines:         8;
+    fixed-height:  false;
+    dynamic:       true;
+    scrollbar:     false;
+    spacing:       4px;
+    layout:        vertical;
+    cycle:         true;
+}
+
+element {
+    padding:       8px 10px;
+    spacing:       12px;
+    border-radius: 5px;
+    cursor:        pointer;
+    children:      [ "element-icon", "element-text" ];
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color:       @fg-primary;
+}
+
+element normal.active,
+element alternate.active {
+    background-color: @orange-tint;
+    text-color:       @orange-soft;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    background-color: transparent;
+    text-color:       @accent-red;
+}
+
+element selected.normal {
+    background-color: @orange-fill;
+    text-color:       @fg-on-orange;
+}
+
+element selected.active {
+    background-color: @orange-strong;
+    text-color:       @fg-on-orange;
+}
+
+element selected.urgent {
+    background-color: @accent-red;
+    text-color:       @fg-on-orange;
+}
+
+element-icon {
+    size:             24px;
+    background-color: transparent;
+    vertical-align:   0.5;
+    cursor:           inherit;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    highlight:        bold;
+    vertical-align:   0.5;
+    cursor:           inherit;
+}
