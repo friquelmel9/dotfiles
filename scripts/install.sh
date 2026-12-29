@@ -15,6 +15,7 @@ DEFAULT_APPS=(
     "fastfetch"
     "yazi"
     "fzf"
+    "rofi"
 )
 
 # Check whether a target path is already managed by git (either a symlink into
